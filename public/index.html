@@ -1,0 +1,950 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ابی سکه | خرید و فروش سکه بله و روبیکا</title>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#120a07;--card:#1e110c;--line:#4a2a1c;--tx:#f6e9e0;--mut:#b49c8e;--or:#ff7b3d;--gr:#2ecc71;--rd:#ff5252;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{background:radial-gradient(circle at 90% 0,#102b49 0,transparent 35%),radial-gradient(circle at 0 60%,#171d45 0,transparent 30%),var(--bg);color:var(--tx);font-family:Vazirmatn,Tahoma,sans-serif;line-height:1.9;padding-bottom:90px}
+.w{max-width:760px;margin:auto;padding:0 18px}
+header{position:sticky;top:0;z-index:5;background:#120a07ee;border-bottom:1px solid var(--line);backdrop-filter:blur(8px)}
+header .w{display:flex;align-items:center;gap:8px;padding:10px 18px}
+.logo{display:flex;align-items:center;gap:8px;font-weight:800;color:var(--or);margin-inline-end:auto}
+.logo i{width:38px;height:38px;border-radius:10px;background:var(--or);display:grid;place-items:center;font-style:normal;color:#fff}
+.b{display:inline-block;border:1px solid var(--line);background:#2a1912;color:var(--tx);padding:8px 18px;border-radius:12px;font:inherit;font-weight:600;cursor:pointer;text-decoration:none}
+.b.p{background:var(--or);border-color:var(--or);color:#1a0b05}
+.hero{text-align:center;padding:44px 0 20px}
+.pill{display:inline-block;border:1px solid var(--line);border-radius:99px;padding:3px 16px;font-size:.85rem;color:var(--or)}
+.pill:before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--gr);margin-inline-end:8px}
+h1{font-size:2.2rem;line-height:1.5;margin:16px 0 8px}h1 span{color:var(--or)}
+.hero p{color:var(--mut)}
+.cta{display:flex;gap:10px;margin:22px 0 10px}.cta .b{flex:1;padding:14px}
+.stats{display:flex;justify-content:space-around;margin:28px 0;color:var(--mut);font-size:.9rem}
+.stats b{display:block;color:var(--or);font-size:1.8rem}
+.tick{overflow:hidden;border-block:1px solid var(--line);padding:8px 0;white-space:nowrap}
+.tick div{display:inline-block;animation:t 30s linear infinite}
+.tick span{margin:0 22px;font-size:.9rem}
+@keyframes t{to{transform:translateX(50%)}}
+h2{text-align:center;font-size:1.5rem;margin:44px 0 6px}
+.sub{text-align:center;color:var(--mut);margin-bottom:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:16px}
+.tabs{display:flex;gap:8px;margin-bottom:10px}.tabs .b{flex:1}
+.tabs .on{background:var(--or);color:#1a0b05;border-color:var(--or)}
+.row{display:flex;justify-content:space-between;align-items:center;padding:11px 4px;border-bottom:1px solid #3a2216}
+.row small{display:block;color:var(--mut);font-size:.75rem;line-height:1.4}
+.row em{font-style:normal;font-weight:800;font-size:1.1rem}
+.buy em{color:var(--gr)}.sell em{color:var(--rd)}
+.grid{display:grid;gap:10px}
+.f{display:flex;gap:14px;align-items:center}.f i{font-style:normal;font-size:1.5rem;background:#2d1b12;border-radius:12px;width:50px;height:50px;display:grid;place-items:center;flex:none}
+.f p{color:var(--mut);font-size:.92rem;line-height:1.7}
+.n{background:var(--or);color:#1a0b05;border-radius:50%;width:44px;height:44px;display:grid;place-items:center;font-weight:800;flex:none}
+details{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px 16px;margin-bottom:10px}
+summary{font-weight:600;cursor:pointer}details p{color:var(--mut);margin-top:8px}
+.ch{display:grid;gap:10px;margin-top:14px}.ch .bl{background:#2f6fe4;border-color:#2f6fe4}.ch .pu{background:#8e44ad;border-color:#8e44ad}
+.end{text-align:center;margin-top:44px;background:linear-gradient(135deg,#123b60,#172b4b);border-radius:22px;padding:26px 16px}
+.end .cta{justify-content:center}.end .cta .b{flex:0 0 auto}
+footer{text-align:center;color:var(--mut);font-size:.85rem;margin:40px 0 20px;padding-top:18px;border-top:1px solid var(--line)}
+nav{position:fixed;bottom:0;inset-inline:0;z-index:5;background:#150b07;border-top:1px solid var(--line);display:flex;justify-content:space-around;padding:8px 8px calc(8px + env(safe-area-inset-bottom,0px))}
+nav a{color:var(--mut);text-decoration:none;text-align:center;font-size:.8rem;padding:4px 14px;border-radius:12px;line-height:1.5}
+nav a:first-child{background:#2a1912;color:var(--or)}nav a i{display:block;font-style:normal;font-size:1.4rem}
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background-image:radial-gradient(1.5px 1.5px at 20px 30px,#fff9,transparent),radial-gradient(1px 1px at 90px 70px,#fff7,transparent),radial-gradient(1.5px 1.5px at 150px 120px,#9ceaffbb,transparent);background-size:180px 160px;animation:tw 6s ease-in-out infinite alternate}
+@keyframes tw{from{opacity:.5}to{opacity:1}}
+.pl{position:fixed;z-index:-1;border-radius:50%;pointer-events:none}
+.p1{top:-60px;right:-70px;width:220px;height:220px;background:radial-gradient(circle at 35% 35%,#b5532b,#102b49 60%,#09182a)}
+.p2{bottom:90px;left:-80px;width:150px;height:150px;background:radial-gradient(circle at 60% 40%,#8a7a70,#3a302b 65%,#0a1728);opacity:.7}
+.fab{position:fixed;z-index:6;bottom:calc(84px + env(safe-area-inset-bottom,0px));width:54px;height:54px;border-radius:50%;display:grid;place-items:center;font-size:1.4rem;text-decoration:none;border:1px solid var(--line)}
+.fab.a{left:16px;background:#150b07}.fab.b2{right:16px;background:var(--or);color:#1a0b05}
+.calc{display:grid;gap:10px}
+.md{position:fixed;inset:0;z-index:20;background:#000a;display:none;align-items:center;justify-content:center;padding:18px}.md.on{display:flex}
+.mb{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:20px;width:100%;max-width:400px;display:grid;gap:10px}
+.mb input{background:#2a1912;color:var(--tx);border:1px solid var(--line);border-radius:12px;padding:12px;font:inherit;width:100%}
+#mm{text-align:center;font-size:.9rem;min-height:1.6em}
+.lb .row span:first-child{display:flex;gap:10px;align-items:center}.rk{width:30px;height:30px;border-radius:50%;background:#2d1b12;display:grid;place-items:center;font-size:.85rem}
+.ru{padding-inline-start:20px;color:var(--mut);font-size:.92rem}
+.ar{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:6px;align-items:center;margin-bottom:6px;font-size:.85rem}.ar input{background:#2a1912;color:var(--tx);border:1px solid var(--line);border-radius:8px;padding:6px;font:inherit;width:100%}
+.calc select,.calc input,.calc textarea{background:#2a1912;color:var(--tx);border:1px solid var(--line);border-radius:12px;padding:11px;font:inherit;width:100%}
+.calc textarea{resize:vertical;line-height:1.7}
+.res{text-align:center;background:#2a1912;border-radius:14px;padding:12px}.res b{display:block;font-size:1.6rem;color:var(--or)}
+
+/* ===== SOKKE PLUS VISUAL REBUILD ===== */
+:root{
+ color-scheme:dark;
+ --bg:#081321;--card:#101f32;--line:#243951;--tx:#eef5ff;--mut:#a8b8cc;
+ --or:#35c9ff;--gr:#47d6a0;--rd:#ff7185;
+}
+html{scroll-padding-top:100px}
+body{
+ background:
+ radial-gradient(ellipse at 80% 4%,rgba(40,91,140,.32),transparent 34%),
+ radial-gradient(ellipse at 5% 48%,rgba(30,69,104,.22),transparent 30%),
+ #081321;
+ color:var(--tx);padding-bottom:100px
+}
+.w{max-width:1180px;padding-inline:28px}
+header{background:rgba(7,18,31,.9);border-bottom:1px solid rgba(232,185,93,.2);backdrop-filter:blur(18px)}
+header .w{min-height:76px;gap:18px;padding-block:12px}
+.logo{font-size:1.12rem;color:var(--tx);gap:11px}
+.logo i{width:44px;height:44px;border-radius:14px;background:linear-gradient(145deg,#f5d58d,#2867d8);color:#102033;box-shadow:0 8px 25px #d6a64a33}
+.desktop-links{display:flex;align-items:center;gap:24px;margin-inline:auto}
+.desktop-links a{color:#bdcadd;text-decoration:none;font-size:.92rem;transition:.2s}
+.desktop-links a:hover{color:var(--or)}
+header .b{min-width:82px;text-align:center;border-radius:12px;padding:8px 16px}
+.b{background:#15283d;border-color:#30465e;border-radius:13px;transition:transform .2s,border-color .2s,background .2s}
+.b:hover{transform:translateY(-2px);border-color:var(--or)}
+.b.p{background:linear-gradient(135deg,#58dcff,#347dff);border-color:#35c9ff;color:#142236;box-shadow:0 8px 22px #d9a84925}
+.hero{
+ position:relative;isolation:isolate;overflow:hidden;text-align:right;
+ display:flex;flex-direction:column;align-items:flex-start;justify-content:center;
+ min-height:420px;margin-top:28px;padding:58px 58px 42px;
+ border:1px solid #29415c;border-radius:30px;
+ background:linear-gradient(110deg,rgba(14,31,50,.97),rgba(16,42,65,.88)),radial-gradient(circle at 15% 30%,#244b6b,transparent 50%);
+ box-shadow:0 24px 70px #0005
+}
+.hero:after{
+ content:"س";position:absolute;z-index:-1;left:8%;top:50%;transform:translateY(-50%) rotate(-12deg);
+ width:250px;height:250px;border-radius:50%;display:grid;place-items:center;
+ border:1px solid #35c9ff66;color:#35c9ff22;font-size:12rem;font-weight:800;
+ box-shadow:0 0 0 18px #35c9ff08,0 0 0 38px #35c9ff06,inset 0 0 55px #35c9ff12
+}
+.pill{border-color:#31506c;background:#35c9ff12;color:#f2cf83;padding:6px 16px}
+h1{font-size:clamp(2.35rem,5vw,3.7rem);line-height:1.45;margin:20px 0 12px;max-width:650px}
+h1 span{color:#8b9cff}
+.hero p{font-size:1.05rem;max-width:570px;color:#b8c7d9}
+.hero .cta{width:min(100%,420px);margin:26px 0 14px}
+.hero .cta .b{padding:13px 20px}
+.hero>a{position:relative;z-index:1}
+.stats{width:min(100%,650px);justify-content:flex-start;gap:14px;margin:32px 0 0}
+.stats>div{min-width:145px;padding:12px 18px;border:1px solid #314861;background:#0b1a2a99;border-radius:15px}
+.stats b{font-size:1.55rem;color:#8b9cff}
+.tick{border-block-color:#263b52;background:#0c1a29;margin-top:24px}
+.tick span{color:#c4d2e2}
+h2{text-align:right;font-size:1.65rem;margin:64px 0 7px;letter-spacing:-.3px}
+.sub{text-align:right;color:var(--mut);margin-bottom:20px}
+#prices~.sub{text-align:right}
+.card{background:linear-gradient(145deg,#13253a,#0e1c2e);border:1px solid #2b425c;border-radius:22px;padding:22px;box-shadow:0 14px 38px #0002}
+#box{max-width:none}
+.tabs{gap:10px}
+.tabs .b{padding:10px 18px}
+.tabs .on{background:#35c9ff;color:#142236;border-color:#35c9ff}
+.row{padding:14px 10px;border-bottom-color:#273d55;gap:14px}
+.row:last-child{border-bottom:0}
+.row em{font-size:1.08rem}
+.row small{margin-top:3px}
+.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.f{min-height:108px;padding:20px}
+.f i{background:#203a53;color:#8b9cff;width:54px;height:54px;border:1px solid #38516b}
+.f p{color:#aebed0}
+.n{background:linear-gradient(145deg,#58dcff,#347dff);color:#102033}
+details{background:#102137;border-color:#2a4058;border-radius:16px;padding:16px 20px}
+details[open]{border-color:#397fc2}
+summary{color:#edf3fb}
+details p{color:#afbed0}
+.ru{color:#b7c5d5;line-height:2.2}
+.ch{grid-template-columns:repeat(2,minmax(0,1fr))}
+.ch .bl{background:#2868c8;border-color:#2868c8}
+.ch .pu{background:#7845a5;border-color:#7845a5}
+.end{margin-top:64px;padding:42px 30px;border:1px solid #314861;background:radial-gradient(circle at 80% 0,#314d65,transparent 55%),linear-gradient(130deg,#142b42,#101b2b)}
+.end h2{text-align:center}
+.end .sub{text-align:center}
+footer{border-color:#263b52}
+nav{background:rgba(7,18,31,.96);border-top-color:#293e55;backdrop-filter:blur(16px)}
+nav a{color:#9fb1c7}
+nav a:first-child{background:#1b3047;color:#8b9cff}
+.fab{box-shadow:0 8px 24px #0005;border-color:#3c5269}
+.fab.a{background:#13263a}
+.fab.b2{background:linear-gradient(145deg,#58dcff,#dba84d);color:#102033}
+.md{backdrop-filter:blur(8px)}
+.mb{background:#102137;border-color:#344c66;box-shadow:0 25px 80px #0009}
+.mb input,.calc select,.calc input,.calc textarea{background:#0b1a2b;border-color:#334b64;color:#eef5ff}
+.res{background:#0b1a2b;border:1px solid #2c435d}
+.res b{color:#8b9cff}
+.ar{grid-template-columns:1.5fr 1fr 1fr 1.2fr;gap:8px}
+.ar input{min-width:0;background:#0b1a2b;border-color:#344b64;border-radius:10px;padding:9px 10px}
+#adm{background:linear-gradient(145deg,#142a40,#0d1b2b)}
+#adm .calc input,#adm textarea{background:#0a1929;border-color:#344b64}
+#adm .b{min-height:42px}
+@media(max-width:800px){
+ .w{padding-inline:18px}
+ .desktop-links{gap:12px}
+ .desktop-links a{font-size:.82rem}
+ .hero{padding:42px 30px;min-height:390px}
+ .hero:after{left:-30px;opacity:.65}
+ .stats>div{min-width:0;flex:1;padding:10px}
+}
+@media(max-width:620px){
+ body{padding-bottom:88px}
+ .w{padding-inline:14px}
+ header .w{min-height:66px;gap:7px;padding:9px 14px}
+ .desktop-links{display:none}
+ .logo{font-size:1rem}
+ .logo i{width:38px;height:38px}
+ header .b{min-width:0;padding:7px 12px;font-size:.85rem}
+ .hero{margin-top:14px;padding:34px 22px 26px;min-height:0;border-radius:23px;text-align:right}
+ .hero:after{width:155px;height:155px;left:-35px;top:32%;font-size:7rem}
+ h1{font-size:2rem;line-height:1.55;max-width:100%}
+ .hero p{font-size:.92rem;max-width:90%}
+ .hero .cta{width:100%;gap:8px}
+ .hero .cta .b{padding:11px 8px;font-size:.88rem}
+ .stats{gap:7px;margin-top:24px}
+ .stats>div{padding:8px 5px;text-align:center;font-size:.72rem}
+ .stats b{font-size:1.2rem}
+ h2{font-size:1.35rem;margin-top:46px}
+ .sub{font-size:.88rem}
+ .card{padding:15px;border-radius:18px}
+ .grid{grid-template-columns:1fr;gap:10px}
+ .f{min-height:0;padding:15px}
+ .f i{width:46px;height:46px;font-size:1.3rem}
+ .ch{grid-template-columns:1fr}
+ .end{padding:28px 16px}
+ .end .cta{flex-wrap:wrap}
+ .end .cta .b{flex:1 1 130px}
+ .ar{grid-template-columns:1.15fr .9fr .9fr 1fr;gap:4px;font-size:.73rem}
+ .ar input{font-size:.78rem;padding:7px 4px}
+ nav a{font-size:.72rem;padding:4px 9px}
+ nav a i{font-size:1.25rem}
+}
+@media(prefers-reduced-motion:reduce){
+ *,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}
+}
+
+
+/* کنار هم قرار گرفتن قیمت‌ها و ماشین‌حساب */
+.trade-layout{
+ display:grid;
+ grid-template-columns:minmax(0,1fr) minmax(0,1fr);
+ gap:18px;
+ align-items:start;
+ direction:rtl;
+}
+.trade-panel{min-width:0}
+.trade-panel h2{margin-top:0}
+.trade-panel .card{height:auto;min-width:0}
+.trade-panel .calc{display:flex;flex-direction:column;gap:12px}
+@media(max-width:800px){
+ .trade-layout{grid-template-columns:minmax(0,1fr)}
+}
+
+/* بهبود هدر و منو با حفظ پالت رنگ فعلی */
+header{box-shadow:0 8px 24px rgba(0,0,0,.16)}
+header .w{max-width:1180px;min-height:72px;padding-inline:22px;gap:12px}
+.logo{font-size:1.12rem;white-space:nowrap}
+.logo i{box-shadow:0 5px 14px rgba(0,0,0,.18)}
+.desktop-links{gap:7px;padding:5px;border:1px solid var(--line);border-radius:15px;background:rgba(255,255,255,.025)}
+.desktop-links a{padding:7px 12px;border-radius:10px;white-space:nowrap}
+.desktop-links a:hover{background:rgba(255,255,255,.06);color:var(--or)}
+header .b{white-space:nowrap}
+.mobile-links{display:none}
+@media(max-width:800px){
+ header .w{min-height:66px;padding-inline:18px}
+ .desktop-links{gap:2px}
+ .desktop-links a{padding:6px 8px;font-size:.78rem}
+}
+@media(max-width:620px){
+ header .w{min-height:62px;padding:8px 14px}
+ .mobile-links{display:flex;gap:7px;align-items:center;overflow-x:auto;overscroll-behavior-inline:contain;scrollbar-width:none;padding:7px 14px 10px;border-top:1px solid var(--line);background:rgba(18,10,7,.96)}
+ .mobile-links::-webkit-scrollbar{display:none}
+ .mobile-links a{flex:0 0 auto;color:var(--mut);text-decoration:none;font-size:.78rem;padding:5px 11px;border:1px solid var(--line);border-radius:999px;background:var(--card);white-space:nowrap}
+ .mobile-links a:active,.mobile-links a:focus{color:var(--or);border-color:var(--or);outline:none}
+ html{scroll-padding-top:116px}
+}
+
+/* Visual polish: motion and depth while preserving the existing palette */
+:root{--lift-shadow:0 16px 38px #0005}
+body{background-image:radial-gradient(ellipse at 12% 12%,color-mix(in srgb,var(--or) 13%,transparent),transparent 34%),radial-gradient(ellipse at 88% 42%,color-mix(in srgb,var(--gr) 9%,transparent),transparent 32%),radial-gradient(circle at 50% 100%,#ffffff08,transparent 38%),radial-gradient(circle at 90% 0,#102b49 0,transparent 35%),radial-gradient(circle at 0 60%,#171d45 0,transparent 30%)}
+header{box-shadow:0 8px 24px #0003}
+.logo i{box-shadow:0 0 0 5px color-mix(in srgb,var(--or) 12%,transparent);transition:transform .25s,box-shadow .25s}
+.logo:hover i{transform:rotate(-8deg) scale(1.06);box-shadow:0 0 0 8px color-mix(in srgb,var(--or) 17%,transparent)}
+.b{transition:transform .2s ease,box-shadow .2s ease,filter .2s ease}
+.b:hover{transform:translateY(-2px);box-shadow:0 8px 18px #0004;filter:brightness(1.08)}
+.b:active{transform:translateY(0) scale(.98)}
+.hero{position:relative;isolation:isolate}
+.hero:before{content:"";position:absolute;z-index:-1;width:min(70vw,520px);height:min(70vw,520px);border-radius:50%;inset:5% auto auto 50%;transform:translateX(-50%);background:radial-gradient(circle,color-mix(in srgb,var(--or) 13%,transparent),transparent 68%);filter:blur(8px);pointer-events:none;animation:heroBreathe 7s ease-in-out infinite}
+h1 span{text-shadow:0 0 24px color-mix(in srgb,var(--or) 25%,transparent)}
+.card,details,.end{box-shadow:0 8px 24px #0002;transition:transform .25s ease,border-color .25s ease,box-shadow .25s ease}
+.card:hover,details:hover{transform:translateY(-3px);border-color:color-mix(in srgb,var(--or) 55%,var(--line));box-shadow:var(--lift-shadow)}
+.f i,.n{transition:transform .25s ease,box-shadow .25s ease}
+.f:hover i{transform:rotate(-5deg) scale(1.07);box-shadow:0 8px 18px #0004}
+.stats b{ text-shadow:0 0 20px color-mix(in srgb,var(--or) 22%,transparent)}
+.tick{background:linear-gradient(90deg,transparent,color-mix(in srgb,var(--or) 5%,transparent),transparent)}
+.tick div{will-change:transform}
+.tick:hover div{animation-play-state:paused}
+.row{transition:background .2s ease,padding .2s ease}
+.row:hover{background:#ffffff08;padding-inline:10px}
+nav a{transition:color .2s ease,background .2s ease,transform .2s ease}
+nav a:hover{color:var(--or);background:#ffffff0b;transform:translateY(-2px)}
+.cta .b.p{box-shadow:0 8px 22px color-mix(in srgb,var(--or) 18%,transparent)}
+.end{position:relative;overflow:hidden}
+.end:after{content:"";position:absolute;inset:-80% auto -80% -35%;width:28%;transform:rotate(22deg);background:linear-gradient(90deg,transparent,#ffffff12,transparent);animation:softShine 8s ease-in-out infinite;pointer-events:none}
+@keyframes heroBreathe{0%,100%{opacity:.55;transform:translateX(-50%) scale(.92)}50%{opacity:1;transform:translateX(-50%) scale(1.08)}}
+@keyframes softShine{0%,55%{left:-40%}85%,100%{left:130%}}
+@media(hover:none){.card:hover,details:hover,.row:hover,nav a:hover{transform:none}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}}
+
+
+
+
+/* پس‌زمینه متحرک سبک؛ فقط یک لایه ثابت و بدون blur یا ذرات متعدد */
+body{position:relative;isolation:isolate;overflow-x:hidden}
+body:before{
+ content:"";position:fixed;inset:-18%;z-index:-1;pointer-events:none;
+ background:
+  radial-gradient(ellipse at 18% 28%,rgba(255,123,61,.13),transparent 34%),
+  radial-gradient(ellipse at 78% 68%,rgba(46,204,113,.09),transparent 32%),
+  radial-gradient(ellipse at 72% 12%,rgba(100,130,255,.07),transparent 28%);
+ opacity:.72;transform:translate3d(0,0,0);
+ animation:softBackgroundDrift 34s ease-in-out infinite alternate;
+}
+@keyframes softBackgroundDrift{
+ from{transform:translate3d(-1.2%, -1%, 0) scale(1)}
+ to{transform:translate3d(1.2%, 1%, 0) scale(1.025)}
+}
+/* افکت‌های پرهزینه حذف شده‌اند؛ هدر نیز بدون backdrop-filter */
+header{backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
+@media(prefers-reduced-motion:reduce){
+ body:before{animation:none}
+}
+
+
+/* ===== یکپارچه‌سازی نهایی ظاهر: فقط پالت سرمه‌ای/طلایی ===== */
+body{background:radial-gradient(ellipse at 80% 4%,rgba(40,91,140,.32),transparent 34%),radial-gradient(ellipse at 5% 48%,rgba(30,69,104,.22),transparent 30%),#081321}
+body:before{background:radial-gradient(ellipse at 18% 28%,rgba(232,185,93,.09),transparent 34%),radial-gradient(ellipse at 78% 68%,rgba(71,214,160,.06),transparent 32%),radial-gradient(ellipse at 72% 12%,rgba(100,150,255,.08),transparent 28%)}
+.pl{display:none}
+/* نوار چیپ‌های بخش‌ها (موبایل) داخل هدر بماند، نه ته صفحه */
+header nav.mobile-links{display:none;position:static;inset:auto;z-index:auto;justify-content:flex-start;backdrop-filter:none;border-top:1px solid var(--line);background:rgba(8,19,33,.96);padding:7px 14px 10px}
+header nav.mobile-links a,header nav.mobile-links a:first-child{background:var(--card);color:var(--mut);border:1px solid var(--line);border-radius:999px;padding:5px 11px;font-size:.78rem;line-height:1.6;transform:none}
+header nav.mobile-links a:hover,header nav.mobile-links a:focus{color:var(--or);border-color:var(--or)}
+@media(max-width:620px){header nav.mobile-links{display:flex}}
+/* منوی پایین فقط برای موبایل/تبلت؛ در دسکتاپ منوی بالا کافی است */
+@media(min-width:801px){body>nav{display:none}body{padding-bottom:40px}.fab{bottom:24px}}
+
+/* ===== کوپن، دعوت، گردونه ===== */
+.b[disabled]{opacity:.45;cursor:not-allowed;transform:none;filter:none}
+.loy{display:grid;gap:14px}
+.loy .bal{text-align:center}.loy .bal b{display:block;font-size:2.2rem;color:var(--or);line-height:1.4}
+.loy .box{background:#0b1a2b;border:1px solid #2c435d;border-radius:16px;padding:14px;display:grid;gap:10px}
+.loy .box small{color:var(--mut);line-height:1.7}
+.refc{display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.refc code,.loy code{direction:ltr;display:inline-block;background:#081321;border:1px solid #2c435d;border-radius:10px;padding:3px 12px;letter-spacing:2px;color:var(--or)}
+.wh{position:relative;width:min(260px,72vw);aspect-ratio:1;margin:10px auto 4px}
+.wh .disc{width:100%;height:100%;border-radius:50%;border:4px solid var(--or);box-shadow:0 0 0 6px #35c9ff18,0 10px 30px #0006;transition:transform 4.2s cubic-bezier(.12,.7,.1,1)}
+.wh:before{content:"";position:absolute;top:-12px;left:50%;margin-left:-11px;border:11px solid transparent;border-top:20px solid var(--rd);z-index:2}
+.wh:after{content:"";position:absolute;inset:42%;border-radius:50%;background:#081321;border:3px solid var(--or)}
+.lg{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:.82rem;color:var(--mut);justify-content:center}.lg i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-inline-end:5px}
+.lbl{display:grid;gap:4px;font-size:.85rem;color:var(--mut)}
+.stats>div{min-width:120px}
+
+#adm{max-width:1180px;margin:22px auto!important;border-color:#35c9ff66;box-shadow:0 18px 55px #0005;background:linear-gradient(145deg,#12243a,#0d1b2c)}
+#adm>h3{font-size:1.5rem;color:#8b9cff}#adm .admin-section{border:1px solid #314861;border-radius:16px;padding:14px;margin:12px 0;background:#0c1b2c}#adm .admin-section h4{margin:0 0 12px;color:#8b9cff}#adm input,#adm textarea,#walletBox input,#walletBox select{background:#15283d;color:var(--tx);border:1px solid #30465e;border-radius:10px;padding:10px;font:inherit;width:100%;margin:4px 0}.admin-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:10px}.admin-coin{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;align-items:center;padding:8px 0;border-bottom:1px solid #314861;font-size:.82rem}.admin-coin input{min-width:0}.admin-customer{padding:10px;border-bottom:1px solid #314861;display:grid;grid-template-columns:1fr 1fr;gap:4px}.admin-customer small{color:var(--mut)}.receipt-link{display:inline-block;margin:3px;padding:6px 9px;border:1px solid #405775;border-radius:8px;color:#8b9cff}.wallet-balance{font-size:1.8rem;color:#8b9cff;font-weight:800}.wallet-actions{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:8px}.lbl{display:block;font-size:.9rem;color:var(--mut);margin:8px 0}
+
+.admin-nav{display:grid;grid-template-columns:repeat(auto-fit,minmax(135px,1fr));gap:8px;margin:18px 0}.admin-nav .b{background:#172b42;border:1px solid #35506d}.admin-nav .b.on{background:linear-gradient(120deg,#2867d8,#718cff);color:#17202d}.admin-pane{border:1px solid #344c66;background:#0b1929;border-radius:16px;padding:16px;margin-top:12px}.admin-pane h4{color:#8b9cff;margin:0 0 12px}.admin-pane[data-view]{display:none}.admin-pane[data-view="customers"]{display:block}#adminTopBtn{border-radius:12px;white-space:nowrap}#adm{border:1px solid #425a73;box-shadow:0 18px 55px #0008}#adminShell .admin-customer{background:#102238;border-radius:12px;margin:8px 0;padding:12px}#adminShell .admin-customer input{min-width:170px;flex:1}
+@media(max-width:650px){.admin-coin{grid-template-columns:1fr 1fr}.admin-customer{grid-template-columns:1fr}}
+#headerWallet{display:none;white-space:nowrap;margin-inline-start:18px;margin-inline-end:6px;flex-shrink:0;border:1px solid rgba(232,185,93,.42);background:linear-gradient(135deg,#243a4e,#14263a);color:#8b9cff;border-radius:12px;padding:7px 11px;font-size:.82rem;font-weight:700;text-decoration:none;line-height:1.5}
+#headerWallet strong{color:#fff;font-weight:800}
+@media(max-width:620px){header .w{flex-wrap:wrap}header .logo{margin-inline-end:auto}#headerWallet{order:4;flex:1 0 100%;text-align:center;padding:5px 8px;font-size:.78rem}header .w>#adminTopBtn{order:3}}
+
+/* Header account controls: non-overlapping responsive layout */
+header .w{display:flex;align-items:center;gap:clamp(10px,1.5vw,22px);min-width:0}
+header .header-actions{display:flex;align-items:center;justify-content:flex-end;gap:12px;min-width:0;flex:0 0 auto}
+header .header-actions>.b{flex:0 0 auto;min-width:88px;max-width:100%;white-space:nowrap;text-align:center}
+#headerWallet{display:inline-flex;align-items:center;justify-content:center;gap:8px;flex:0 1 auto;min-width:160px;max-width:230px;margin:0;padding:8px 13px;white-space:normal;text-align:center;line-height:1.6;overflow-wrap:anywhere}
+#headerWallet span{display:inline;white-space:normal}
+#headerWallet strong{white-space:nowrap}
+#adminTopBtn{display:inline-flex;align-items:center;justify-content:center;flex:0 0 auto;min-width:104px;max-width:100%;width:auto;padding:8px 12px;white-space:nowrap;box-sizing:border-box;overflow:visible}
+@media(max-width:800px){
+ header .w{flex-wrap:wrap;gap:10px;padding-block:10px}
+ header .desktop-links{display:none}
+ header .header-actions{width:100%;flex:1 1 100%;display:flex;flex-wrap:wrap;justify-content:stretch;gap:9px}
+ header .header-actions>.b{flex:1 1 120px;min-width:0}
+ #headerWallet{flex:1 1 170px;min-width:0;max-width:none;margin:0}
+ #adminTopBtn{flex:1 1 120px;min-width:0;width:auto}
+}
+@media(max-width:620px){
+ header .w{display:grid;grid-template-columns:minmax(0,1fr);gap:9px;padding:10px 14px}
+ header .logo{justify-self:center;margin:0}
+ header .header-actions{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px;width:100%;}
+ header .header-actions>.b, #headerWallet, #adminTopBtn{width:100%;min-width:0;max-width:none;min-height:42px;margin:0;padding:7px 8px;font-size:.78rem;white-space:normal;overflow-wrap:anywhere}
+ #headerWallet{display:flex;flex-direction:column;gap:0;line-height:1.45}
+ #headerWallet span{display:block}
+ #headerWallet strong{white-space:normal}
+ #adminTopBtn{justify-self:stretch}
+}
+
+/* Account page form polish: full-width dark fields and consistent card spacing */
+#accountBox>.box{background:linear-gradient(145deg,#121832,#0e142b);border:1px solid #25334f;border-radius:22px;padding:22px 20px;box-shadow:0 12px 30px #0003;margin-bottom:16px}
+#accountBox>.box h4{color:#aebfdd;font-size:1rem;margin:0 0 18px;text-align:right}
+#accountBox .account-form .lbl{display:grid;grid-template-columns:minmax(0,1fr);gap:9px;margin:16px 0 20px;color:#aebfdd;font-size:.95rem;text-align:right}
+#accountBox .account-form input{display:block;width:100%;min-width:0;min-height:58px;padding:13px 16px;margin:0;background:#080f20!important;color:#f0f3fb!important;border:1px solid #26334f!important;border-radius:14px;font:inherit;font-size:1rem;box-shadow:inset 0 1px 3px #0004}
+#accountBox .account-form input:focus{outline:none;border-color:#36b9f1!important;box-shadow:0 0 0 3px #36b9f122}
+#accountBox .account-form input::placeholder{color:#77869f}
+#accountBox .account-save{display:block;width:100%;min-height:58px;margin:14px 0 22px;padding:12px 16px;font-size:1rem;border-radius:14px}
+#accountBox .account-form h4:not(:first-child){margin-top:26px}
+#accountBox #profileMsg,#accountBox #passMsg{min-height:1.6em;margin-top:8px;color:#aebfdd}
+@media(max-width:620px){#accountBox>.box{padding:20px 16px;border-radius:20px}#accountBox .account-form input{min-height:60px;font-size:1rem}#accountBox .account-form .lbl{margin:15px 0 19px}}
+
+
+
+/* ===== ABI SEKKE: COOL NEON / GLASS THEME (NO GOLD) ===== */
+:root{
+ color-scheme:dark;
+ --bg:#070d19;--card:#0e192b;--line:#263b58;--tx:#edf5ff;--mut:#9eb1ca;
+ --or:#39c9ff;--gr:#43dfb0;--rd:#ff718b;--lift-shadow:0 18px 48px #0008;
+}
+body{
+ background:
+  radial-gradient(ellipse at 82% 0%,rgba(36,125,255,.23),transparent 34%),
+  radial-gradient(ellipse at 5% 42%,rgba(115,76,255,.16),transparent 31%),
+  radial-gradient(ellipse at 55% 100%,rgba(0,203,232,.09),transparent 38%),#070d19;
+ color:var(--tx);
+}
+body:before{
+ background:
+  radial-gradient(ellipse at 16% 25%,rgba(45,196,255,.13),transparent 34%),
+  radial-gradient(ellipse at 82% 62%,rgba(111,91,255,.12),transparent 32%),
+  radial-gradient(ellipse at 70% 10%,rgba(40,126,255,.10),transparent 29%);
+ opacity:.8;
+}
+header{background:rgba(7,13,25,.94);border-bottom:1px solid #29415f;box-shadow:0 10px 35px #0006}
+.logo{color:#eaf5ff}
+.logo i{background:linear-gradient(145deg,#48dcff,#347dff);color:#061323;box-shadow:0 0 0 5px #39c9ff18,0 0 28px #39c9ff35}
+.b{background:linear-gradient(145deg,#14263e,#102039);border-color:#304b6b;color:#eaf5ff}
+.b:hover{border-color:#49d4ff;box-shadow:0 0 0 1px #39c9ff22,0 9px 25px #0006}
+.b.p,.cta .b.p,.fab.b2{
+ background:linear-gradient(120deg,#43d9ff,#397cff 72%,#6b73ff);
+ border-color:#43caff;color:#061323;
+ box-shadow:0 8px 26px #258fff3d,0 0 22px #36caff20;
+}
+.pill{border-color:#2878a8;background:#39c9ff12;color:#79e2ff;box-shadow:0 0 22px #39c9ff12}
+.pill:before{background:#43dfb0;box-shadow:0 0 12px #43dfb0}
+h1 span{color:#55d8ff;text-shadow:0 0 28px #35c9ff55}
+.hero{
+ border-color:#2b4b70;
+ background:linear-gradient(112deg,rgba(10,25,45,.97),rgba(14,35,62,.9)),radial-gradient(circle at 12% 24%,#174c78,transparent 56%);
+ box-shadow:0 25px 80px #0008,0 0 45px #238cff12;
+}
+.hero:after{border-color:#39c9ff55;color:#39c9ff18;box-shadow:0 0 0 18px #39c9ff08,0 0 0 38px #39c9ff06,inset 0 0 55px #39c9ff12}
+.hero:before{background:radial-gradient(circle,#39c9ff20,transparent 68%)}
+.stats>div{border-color:#2b4563;background:linear-gradient(145deg,#10243cbb,#0b1729bb);box-shadow:inset 0 1px #ffffff08}
+.stats b{color:#62dcff;text-shadow:0 0 18px #39c9ff35}
+.tick{background:linear-gradient(90deg,transparent,#39c9ff0b,transparent);border-color:#263d5b}
+.card,.end,details{background:linear-gradient(145deg,#12243b,#0b1729);border-color:#2a4564;box-shadow:0 14px 38px #0005}
+.card:hover,details:hover{border-color:#3a9bd0;box-shadow:0 18px 48px #0008,0 0 24px #39c9ff10}
+.tabs .on{background:linear-gradient(120deg,#43d9ff,#397cff);border-color:#43caff;color:#061323}
+.f i{background:linear-gradient(145deg,#173b5b,#172747);border-color:#376187;color:#63dcff;box-shadow:0 0 20px #39c9ff12}
+.n{background:linear-gradient(145deg,#43d9ff,#397cff);color:#061323;box-shadow:0 6px 20px #268fff30}
+.end{border-color:#2e5680;background:radial-gradient(circle at 80% 0,#1c4b70,transparent 55%),linear-gradient(130deg,#102a46,#101a31)}
+nav{background:rgba(6,13,25,.97);border-top-color:#2a405e;box-shadow:0 -10px 35px #0005}
+nav a:first-child{background:#142d49;color:#62dcff}
+nav a:hover,.desktop-links a:hover{color:#62dcff}
+.desktop-links{background:#0c1a2c;border-color:#263f5e}
+.mobile-links{background:rgba(7,13,25,.97);border-color:#263f5e}
+.mobile-links a{background:#101f34;border-color:#2b4564}
+.mobile-links a:active,.mobile-links a:focus{color:#62dcff;border-color:#39c9ff}
+.fab{border-color:#365878;box-shadow:0 8px 25px #0007,0 0 18px #39c9ff12}
+.fab.a{background:#10233a}
+.md{background:#020713cc;backdrop-filter:blur(10px)}
+.mb{background:linear-gradient(145deg,#142943,#0b1729);border-color:#365675;box-shadow:0 25px 90px #000b,0 0 30px #39c9ff12}
+.mb input,.calc select,.calc input,.calc textarea,#adm input,#adm textarea,#walletBox input,#walletBox select{background:#091629;border-color:#2c4868;color:#edf5ff}
+.calc select:focus,.calc input:focus,.calc textarea:focus,#adm input:focus,#adm textarea:focus{outline:none;border-color:#39c9ff;box-shadow:0 0 0 3px #39c9ff1c}
+.res{background:#091629;border-color:#2c4868}
+.res b,.loy .bal b{color:#62dcff;text-shadow:0 0 18px #39c9ff30}
+#adm{border-color:#315477;background:linear-gradient(145deg,#122943,#0a1729);box-shadow:0 20px 65px #0008}
+#adm>h3,#adm .admin-section h4,#adm .admin-pane h4{color:#70dcff}
+#adm .admin-section{background:#0b1b30;border-color:#294765}
+.admin-nav .b{background:#142943;border-color:#304f70}
+.admin-nav .b.on{background:linear-gradient(120deg,#43d9ff,#397cff);color:#061323;border-color:#43caff}
+.admin-pane{background:#09182b;border-color:#2c4868}
+.receipt-link{color:#70dcff;border-color:#3976a3}
+.wallet-balance{color:#62dcff}
+#headerWallet{border-color:#3678a5;background:linear-gradient(135deg,#193b59,#122743);color:#70dcff}
+#headerWallet strong{color:#f4f9ff}
+#accountBox>.box{background:linear-gradient(145deg,#132640,#0b1729);border-color:#2b496a}
+#accountBox>.box h4,#accountBox .account-form .lbl,#accountBox #profileMsg,#accountBox #passMsg{color:#a9c0db}
+#accountBox .account-form input{background:#081426!important;border-color:#2d4968!important;color:#edf5ff!important}
+#accountBox .account-form input:focus{border-color:#39c9ff!important;box-shadow:0 0 0 3px #39c9ff20}
+#accountBox .account-form input::placeholder{color:#7189a7}
+.loy .box{background:#09182b;border-color:#2b4665}
+.refc code,.loy code{background:#071323;border-color:#2c4868;color:#70dcff}
+.wh .disc{border-color:#39c9ff;box-shadow:0 0 0 6px #39c9ff18,0 10px 30px #0007}
+.wh:after{border-color:#39c9ff}
+#headerWallet{box-shadow:0 0 20px #39c9ff12}
+.b[disabled]{opacity:.45}
+@media(max-width:620px){
+ .hero{box-shadow:0 18px 55px #0007,0 0 28px #258fff12}
+ nav a:first-child{box-shadow:0 0 18px #39c9ff16}
+}
+@media(prefers-reduced-motion:reduce){body:before,.hero:before,.end:after{animation:none!important}}
+
+
+/* حذف نوار لینک‌های زیر هدر فقط در موبایل؛ منوی پایین موبایل دست‌نخورده می‌ماند */
+@media(max-width:620px){header nav.mobile-links,.mobile-links{display:none!important}}
+</style>
+</head>
+<body>
+<header><div class="w"><div class="logo"><i>$</i>ابی سکه</div><div class="desktop-links"><a href="#prices">قیمت‌ها</a><a href="#features">امکانات</a><a href="#faq">سؤالات متداول</a><a href="#rules">قوانین</a><a href="#loy">کوپن‌ها</a><a href="#lb">رتبه‌بندی</a></div><div class="header-actions"><a class="b" href="#" onclick="openM('login');return false">ورود</a><a class="b p" href="#" onclick="openM('reg');return false">ثبت‌نام</a></div></div></header>
+<main class="w">
+<section class="hero">
+<span class="pill">قیمت‌های لحظه‌ای آپدیت می‌شوند</span>
+<h1>خرید و فروش<br><span>سکه بله و روبیکا</span></h1>
+<p>سریع، امن و کاملاً کارت به کارت. بدون واسطه، پشتیبانی ۲۴ ساعته.</p>
+<div class="cta"><a class="b" href="#prices" onclick="setT('sell')">🔴 فروش سکه</a><a class="b p" href="#prices" onclick="setT('buy')">🟢 خرید سکه</a></div>
+<a href="#" onclick="openM('reg');return false" style="color:var(--mut);text-decoration:none">ثبت‌نام رایگان ←</a>
+<div class="stats"><div><b id="stU">۲۵۶+</b>کاربر فعال</div><div><b id="stT">۱</b>معامله موفق</div><div><b>۲۴/۷</b>پشتیبانی</div><div><b id="stR">—</b>میانگین امتیاز</div></div>
+</section>
+</main>
+<div class="tick"><div id="tk"></div></div>
+<main class="w">
+<div class="trade-layout">
+<section class="trade-panel">
+<h2 id="prices">📊 قیمت‌های لحظه‌ای</h2>
+<p class="sub">قیمت هر عدد سکه به تومان</p>
+<div class="card" id="box">
+<div class="tabs"><button class="b on" id="tb" onclick="setT('buy')">🟢 خرید</button><button class="b" id="ts" onclick="setT('sell')">🔴 فروش</button></div>
+<div id="list"></div>
+<a class="b p" id="go" href="#end" style="display:block;text-align:center;margin-top:12px"></a>
+</div>
+</section>
+<section class="trade-panel">
+<h2>🧮 ماشین‌حساب سکه</h2><p class="sub">مبلغ معامله را قبل از ثبت سفارش ببینید</p>
+<div class="card calc">
+<select id="cm" onchange="calc()"><option value="buy">🟢 می‌خواهم بخرم (شما پرداخت می‌کنید)</option><option value="sell">🔴 می‌خواهم بفروشم (شما دریافت می‌کنید)</option></select>
+<select id="cc" onchange="calc()"></select>
+<input id="cq" type="number" inputmode="numeric" min="200" value="200" placeholder="تعداد سکه (حداقل ۲۰۰)" oninput="calc()"><input id="cInfo" placeholder=""><div id="sellDestinationBox" style="display:none;align-items:center;gap:8px;flex-wrap:wrap;margin:0"><small id="coinDestination" class="sub" style="margin:0"></small><button class="b" type="button" id="copyCoinDestination">📋 کپی شماره فروشگاه</button></div><div id="buyPayBox"><label class="lbl">روش پرداخت خرید<select id="buyPay"><option value="card">کارت‌به‌کارت</option><option value="wallet">پرداخت از کیف پول</option></select></label></div>
+<div id="buyCardPayment" class="card" style="display:none;margin:8px 0;padding:14px;border-color:#e8b95d">
+<b style="color:var(--or)">💳 اطلاعات پرداخت به فروشگاه</b>
+<div class="row"><span>شماره کارت فروشگاه</span><strong id="buyShopCard" dir="ltr">—</strong></div><button class="b" type="button" id="copyBuyShopCard" style="margin:4px 0 10px">📋 کپی شماره کارت</button>
+<div class="row"><span>نام صاحب کارت</span><strong id="buyShopOwner">—</strong></div>
+<div class="row"><span>مبلغ قابل پرداخت</span><strong id="buyShopAmount" style="color:var(--or)">—</strong></div>
+<p style="font-size:.85rem;color:var(--mut);margin-top:8px">ابتدا مبلغ را به کارت بالا واریز کنید، سپس تصویر رسید را انتخاب کنید و در پایان روی «ارسال رسید و ثبت سفارش» بزنید.</p>
+</div><div id="sellPayoutBox" style="display:none"><label class="lbl">روش دریافت مبلغ فروش<select id="sellPayout"><option value="card">واریز به کارت بانکی</option><option value="wallet">واریز به کیف پول</option></select><small id="sellPayoutHint" class="sub" style="display:block;margin-top:6px"></small></label></div><label class="lbl">رسید (تصویر یا PDF، حداکثر ۵ فایل)<input id="orderReceipts" type="file" accept="image/jpeg,image/png,image/webp,application/pdf" multiple></label><p id="orderReceiptError" role="alert" aria-live="polite" style="display:none;color:#ff8585;background:#4a1820;border:1px solid #a94452;border-radius:10px;padding:10px 12px;margin:6px 0 12px;font-size:.9rem"></p><select id="cd" onchange="calc()" style="display:none"></select>
+<div class="res"><span id="cl"></span><b id="cr"></b><small id="cs" style="color:var(--mut)"></small></div><p id="tradeMessage" role="status" aria-live="polite" style="display:none;margin:4px 0;color:var(--gr);line-height:1.8"></p>
+<a id="orderSubmitBtn" class="b p" href="#" onclick="addO();return false" style="text-align:center">ارسال رسید و ثبت سفارش ←</a>
+</div>
+</section>
+</div>
+
+<h2 id="features">✨ چرا ابی سکه؟</h2><p class="sub">امکانات کامل برای معامله آسان</p>
+<div class="grid">
+<div class="card f"><i>⚡</i><div><b>پردازش فوری</b><p>سفارش‌ها در کمترین زمان بررسی می‌شوند.</p></div></div>
+<div class="card f"><i>🎁</i><div><b>رفرال و امتیاز</b><p>با دعوت دوستان امتیاز بگیرید و کوپن دریافت کنید.</p></div></div>
+<div class="card f"><i>💬</i><div><b>پشتیبانی ۲۴/۷</b><p>تیم پشتیبانی همیشه آماده پاسخگویی است.</p></div></div>
+<div class="card f"><i>🔒</i><div><b>امنیت کامل</b><p>اطلاعات شما با بالاترین استاندارد محافظت می‌شود.</p></div></div>
+<div class="card f"><i>⭐</i><div><b>امتیازدهی</b><p>پس از هر معامله به تجربه خود امتیاز دهید.</p></div></div>
+</div>
+
+<h2>🚀 چطور شروع کنیم؟</h2><p class="sub">فقط در ۴ مرحله ساده</p>
+<div class="grid">
+<div class="card f"><span class="n">۱</span><div><b>📝 ثبت‌نام</b><p>یک حساب رایگان بسازید.</p></div></div>
+<div class="card f"><span class="n">۲</span><div><b>🪙 انتخاب سکه</b><p>نوع و تعداد را مشخص کنید.</p></div></div>
+<div class="card f"><span class="n">۳</span><div><b>💳 پرداخت</b><p>مبلغ را واریز کنید.</p></div></div>
+<div class="card f"><span class="n">۴</span><div><b>✅ تحویل</b><p>پس از تأیید، سکه‌ها ارسال می‌شوند.</p></div></div>
+</div>
+
+<h2 id="faq">❓ سؤالات متداول</h2><br>
+<details><summary>ابی سکه چیست؟</summary><p>محل خرید و فروش سکه بله و سکه روبیکا با قیمت لحظه‌ای و موجودی نمایش‌داده‌شده.</p></details>
+<details><summary>سکه بله و روبیکا را چطور بخریم؟</summary><p>وارد حساب شوید، نوع و تعداد سکه را انتخاب کنید، مبلغ را واریز کنید و پس از تأیید سکه‌ها ارسال می‌شوند.</p></details>
+<details><summary>برای خرید سکه کارمزد دریافت می‌شود؟</summary><p>خیر، خرید بدون کارمزد و با قیمت لحظه‌ای انجام می‌شود.</p></details>
+<details><summary>قیمت سکه را کجا ببینم؟</summary><p>در همین صفحه و همچنین در کانال رسمی، قیمت‌ها به‌روز می‌شوند.</p></details>
+<details><summary>درآمد فروش سکه را چطور دریافت کنم؟</summary><p>پس از ثبت و تأیید سفارش، مبلغ به حساب شما واریز می‌شود.</p></details>
+<details><summary>اگر مشکلی داشتم چطور پشتیبانی بگیرم؟</summary><p>از طریق دکمه پشتیبانی، در هر ساعت شبانه‌روز پاسخگو هستیم.</p></details>
+
+<h2 id="walletTitle">👛 کیف پول من</h2><p class="sub">افزایش موجودی، برداشت و گردش حساب</p><div class="card" id="walletBox"><p class="sub">برای مشاهده کیف پول وارد حساب شوید.</p></div><h2 id="accountTitle">👤 حساب کاربری من</h2><p class="sub">مشاهده و مدیریت اطلاعات حساب</p><div class="card" id="accountBox"><p class="sub">برای مشاهده اطلاعات حساب وارد شوید.</p></div><h2 id="ord">📦 سفارش‌های من</h2><p class="sub">وضعیت سفارش‌های ثبت‌شده</p>
+<div class="card" id="ol"></div>
+
+<h2 id="loy">🎁 کوپن و جایزه‌ها</h2><p class="sub">با هر معامله موفق کوپن بگیرید و به جایزه تبدیلش کنید</p>
+<div class="card" id="loyc"></div>
+
+<h2 id="lb">🏆 لیدربورد</h2><p class="sub">برترین معامله‌گران تا امروز</p>
+<div class="card lb" id="lbl"></div>
+
+<h2 id="rules">📋 قوانین و مقررات</h2><br>
+<div class="card"><ol class="ru" id="ruL"><li>هر کاربر فقط مجاز به داشتن یک حساب است.</li><li>پرداخت فقط از کارت به نام صاحب حساب پذیرفته می‌شود.</li><li>قیمت نهایی، قیمت لحظه ثبت سفارش است.</li><li>پس از ارسال سکه و تأیید، سفارش بررسی و مبلغ واریز می‌شود.</li><li>در صورت هرگونه مشکل، ابتدا با پشتیبانی تماس بگیرید.</li></ol></div>
+
+<div class="card" id="chCard" style="margin-top:24px;text-align:center"><h3>📢 به کانال‌های ما بپیوندید</h3><p class="sub">قیمت لحظه‌ای سکه، اطلاعیه‌ها و تخفیف‌ها را زودتر از همه ببینید.</p>
+<div class="ch"><a class="b bl" id="lBale" href="#">💙 عضویت در کانال بله</a><a class="b pu" id="lRub" href="#">🟣 عضویت در کانال روبیکا</a></div></div>
+
+<section class="end" id="end"><h2 style="margin:0">آماده‌اید شروع کنید؟</h2><p class="sub">ثبت‌نام رایگان در کمتر از یک دقیقه؛ همین امروز اولین معامله‌تان را انجام دهید.</p>
+<div class="cta"><a class="b p" href="#" onclick="openM('reg');return false">🎉 ثبت‌نام رایگان</a><a class="b" href="#" onclick="openM('login');return false">ورود به حساب</a></div></section>
+<div class="card" id="adm" style="display:none;margin-top:30px"><h3>⚙️ پنل مدیریت</h3><p class="sub">قیمت خرید، قیمت فروش و موجودی را تغییر دهید. روی سرور ذخیره می‌شود و همه بازدیدکنندگان قیمت جدید را می‌بینند.</p><div id="al"></div>
+<h4 style="margin:18px 0 6px">🔗 لینک‌ها</h4><p class="sub" style="text-align:right;margin:0 0 8px">لینک کامل بنویسید (با https://). هر کدام را خالی بگذارید، دکمه‌اش در سایت پنهان می‌شود.</p>
+<div class="calc"><input id="sWebsite" dir="ltr" placeholder="آدرس سایت برای درج در پیام قیمت‌ها — https://..."><input id="sBale" dir="ltr" placeholder="لینک کانال بله — https://ble.ir/..."><input id="sRub" dir="ltr" placeholder="لینک کانال روبیکا — https://rubika.ir/..."><input id="sSup" dir="ltr" placeholder="لینک یا آیدی پشتیبانی — https://..."><input id="sCard" dir="ltr" inputmode="numeric" placeholder="شماره کارت (برای واریز خریداران)"><input id="sWalletCard" dir="ltr" inputmode="numeric" placeholder="شماره کارت افزایش موجودی کیف پول"><input id="sCO" placeholder="نام صاحب کارت"><p id="cardNote" style="margin:0;font-size:.85rem"></p><p id="verNote" style="margin:0;font-size:.8rem;color:var(--mut)"></p><p class="sub" style="text-align:right;margin:8px 0 0">قوانین و مقررات (هر خط یک بند):</p><textarea id="sRules" rows="7"></textarea><button class="b" onclick="sS()">ذخیره لینک‌ها</button><p id="sm" style="color:var(--gr)"></p></div>
+<div style="display:flex;gap:8px;margin-top:8px"><button class="b p" onclick="sA()">ذخیره</button><button class="b" onclick="rsA()">بازگردانی پیش‌فرض</button></div><p id="am" style="margin-top:8px;color:var(--gr)"></p></div>
+<footer>© ۱۴۰۵ ابی سکه — تمامی حقوق محفوظ است.<br>قوانین و مقررات · لیدربورد · <a href="#" onclick="tA();return false" style="color:inherit">مدیریت</a></footer>
+</main>
+<div class="md" id="md" onclick="if(event.target===this)closeM()"><div class="mb">
+<div class="tabs"><button class="b" id="ml" onclick="openM('login')">ورود</button><button class="b" id="mr" onclick="openM('reg')">ثبت‌نام</button></div>
+<input id="mn" placeholder="نام و نام خانوادگی"><input id="mcard" dir="ltr" inputmode="numeric" maxlength="19" placeholder="شماره کارت ۱۶ رقمی"><input id="mp" type="tel" inputmode="numeric" placeholder="شماره موبایل (۰۹۱۲...)"><input id="mw" type="password" placeholder="رمز عبور (حداقل ۶ کاراکتر)"><input id="mf" placeholder="کد معرف (اختیاری)">
+<div id="mm"></div>
+<button class="b p" onclick="subM()" id="mg">ثبت‌نام</button><button class="b" onclick="closeM()">بستن</button>
+</div></div>
+<div id="maintenanceScreen" role="dialog" aria-modal="true" style="display:none;position:fixed;inset:0;z-index:19;background:radial-gradient(circle at 50% 20%,rgba(40,110,190,.22),transparent 48%),#071321;align-items:center;justify-content:center;padding:24px;text-align:center"><div style="width:min(100%,520px);padding:34px 24px;border:1px solid #315477;border-radius:24px;background:linear-gradient(145deg,#10243a,#0a1727);box-shadow:0 0 45px rgba(44,139,255,.18)"><div style="font-size:52px;margin-bottom:12px">🛠️</div><h2 style="color:#dcecff;margin:0 0 14px">ابی سکه</h2><p id="maintenanceMessage" style="color:#c1d1e2;line-height:2;margin:0 0 22px">سایت در حال تعمیر یا بروزرسانی است. لطفاً بعداً مراجعه کنید.</p><button class="b p" type="button" onclick="openM('login')">ورود حساب مجاز</button></div></div>
+<i class="pl p1"></i><i class="pl p2"></i>
+<a class="fab a" id="lChan" href="#" title="کانال رسمی">📢</a><a class="fab b2" id="lSup" href="#" title="پشتیبانی">💬</a>
+<nav><a href="#"><i>🏠</i>خانه</a><a href="#prices" onclick="setT('buy')"><i>🟢</i>خرید</a><a href="#prices" onclick="setT('sell')"><i>🔴</i>فروش</a><a href="#" onclick="openM('login');return false"><i>🔑</i>ورود</a><a href="#end"><i>☰</i>بیشتر</a></nav>
+<script>
+const D=[["🟡","بله",42,38,0],["🔵","روبیکا",47,44,2707],["🟣","گپ روبیکا",28,25,0],["🟢","گپ بله",78,60,1949],["🟠","ایتا",33,27,5985],["🟤","کافه ایتا",7,5,0],["⭕","روبیستا",1.35,1.2,99042],["🟩","کافه بله",14,11,1833],["💜","فالوور روبیکا",22,15,1976],["💧","ممبرزگرام (تلگرام)",25,20,9]];
+const f=n=>n.toLocaleString("fa-IR");
+document.getElementById("tk").innerHTML=[...D,...D].map(d=>`<span>${d[0]} ${d[1]}: <b style="color:var(--gr)">${f(d[2])}</b> | <b style="color:var(--rd)">${f(d[3])}</b></span>`).join("");
+function setT(t){
+const b=t==="buy";
+document.getElementById("box").className="card "+t;
+document.getElementById("tb").classList.toggle("on",b);
+document.getElementById("ts").classList.toggle("on",!b);
+document.getElementById("list").innerHTML=D.map(d=>`<div class="row"><span>${d[0]} ${d[1]}${b?`<small>موجودی: ${f(d[4])} عدد</small>`:""}</span><em style="text-align:left">${f(b?d[2]:d[3])} ت${b?ch(d[2],d[5]):ch(d[3],d[6])}</em></div>`).join("");
+document.getElementById("go").textContent=b?"خرید سکه ←":"فروش سکه ←";
+}
+document.getElementById("cc").innerHTML=D.map((d,i)=>`<option value="${i}">${d[0]} ${d[1]}</option>`).join("");
+function calc(){
+const b=document.getElementById("cm").value==="buy",d=D[document.getElementById("cc").value],q=Math.max(0,+document.getElementById("cq").value||0),p=b?d[2]:d[3];
+document.getElementById("cl").textContent=b?"مبلغ قابل پرداخت":"مبلغ قابل دریافت";
+document.getElementById("cr").textContent=f(Math.round(q*p*100)/100)+" تومان";
+document.getElementById("cs").textContent=b&&q>d[4]?"⚠️ تعداد درخواستی بیشتر از موجودی ("+f(d[4])+" عدد) است":"قیمت هر عدد: "+f(p)+" تومان";
+}
+const L=[["آرمان",412],["سارا",367],["مهدی",301],["نیلوفر",258],["رضا",203]];
+document.getElementById("lbl").innerHTML=L.map((l,i)=>`<div class="row"><span><i class="rk">${["🥇","🥈","🥉",f(4),f(5)][i]}</i>${l[0]}</span><em style="color:var(--or)">${f(l[1])} معامله</em></div>`).join("");
+let mode="login";
+function openM(m){mode=m;const r=m==="reg";document.getElementById("md").classList.add("on");document.getElementById("mn").style.display=document.getElementById("mf").style.display=r?"":"none";document.getElementById("mcard").style.display=r?"":"none";document.getElementById("mg").textContent=r?"ثبت‌نام":"ورود";document.getElementById("ml").classList.toggle("on",!r);document.getElementById("mr").classList.toggle("on",r);document.getElementById("mm").textContent=""}
+function closeM(){document.getElementById("md").classList.remove("on")}
+function subM(){const p=document.getElementById("mp").value.trim(),w=document.getElementById("mw").value,n=document.getElementById("mn").value.trim(),m=document.getElementById("mm");
+const e=s=>{m.style.color="var(--rd)";m.textContent=s};
+if(mode==="reg"&&n.length<3)return e("نام خود را وارد کنید.");
+if(mode==="reg"&&!/^\d{16}$/.test(document.getElementById("mcard").value.replace(/[\s-]/g,"").replace(/[۰-۹]/g,c=>String(c.charCodeAt(0)-1776)).replace(/[٠-٩]/g,c=>String(c.charCodeAt(0)-1632))))return e("شماره کارت ۱۶ رقمی را وارد کنید.");
+if(!/^09\d{9}$/.test(p))return e("شماره موبایل معتبر نیست.");
+if(w.length<6)return e("رمز عبور باید حداقل ۶ کاراکتر باشد.");
+m.style.color="var(--gr)";m.textContent="✅ نسخه نمایشی است؛ هنوز به سرور وصل نیست."}
+let O=[];try{O=JSON.parse(localStorage.getItem("o")||"[]")}catch(e){}
+function rO(){document.getElementById("ol").innerHTML=O.length?O.map(o=>`<div class="row"><span>${o.b?"🟢 خرید":"🔴 فروش"} ${o.c}<small>${f(o.q)} عدد${!o.b&&o.feePct?` · خالص ${f(o.netQ||o.q)} عدد`:""} · #${f(o.no||o.id)}</small></span><em style="font-size:.95rem;text-align:left">${f(o.t)} تومان<small>${o.b?"در انتظار پرداخت":"در انتظار ارسال سکه"}</small></em></div>`).join(""):'<p class="sub" style="margin:0">هنوز سفارشی ثبت نکرده‌اید.</p>'}
+function addO(){const b=document.getElementById("cm").value==="buy",d=D[document.getElementById("cc").value],q=Math.floor(+document.getElementById("cq").value||0);
+if(q<1||(b&&q>d[4])){calc();return}
+O.unshift({id:1001+O.length,b,c:d[1],q,t:Math.round(q*(b?d[2]:d[3])*100)/100});
+try{localStorage.setItem("o",JSON.stringify(O))}catch(e){}
+rO();location.hash="ord"}
+rO();
+
+const ch=(c,p)=>p==null||c===p?"":`<small style="color:${c>p?"var(--gr)":"var(--rd)"};text-align:left">${c>p?"▲":"▼"} ${f(Math.abs(Math.round((c-p)*100)/100))}</small>`;
+const DEF=D.map(d=>[d[2],d[3],d[4]]);
+function rT(){document.getElementById("tk").innerHTML=[...D,...D].map(d=>`<span>${d[0]} ${d[1]}: <b style="color:var(--gr)">${f(d[2])}</b> | <b style="color:var(--rd)">${f(d[3])}</b></span>`).join("")}
+function ld(){try{const s=JSON.parse(localStorage.getItem("d")||"null");if(s)s.forEach((r,i)=>{if(D[i]){D[i][2]=+r[0];D[i][3]=+r[1];D[i][4]=+r[2];if(r[3]!=null)D[i][5]=+r[3];if(r[4]!=null)D[i][6]=+r[4]}})}catch(e){}}
+function rA(){document.getElementById("al").innerHTML='<div class="ar" style="color:var(--mut)"><span>سکه</span><span>خرید</span><span>فروش</span><span>موجودی</span></div>'+D.map((d,i)=>`<div class="ar"><span>${d[0]} ${d[1]}</span><input type="number" step="any" min="0" id="a${i}b" value="${d[2]}"><input type="number" step="any" min="0" id="a${i}s" value="${d[3]}"><input type="number" min="0" id="a${i}m" value="${d[4]}"></div>`).join("")}
+function ref(){rT();setT(document.getElementById("tb").classList.contains("on")?"buy":"sell");calc()}
+function sA(){D.forEach((d,i)=>{const g=k=>Math.max(0,+document.getElementById("a"+i+k).value||0);const ob=d[2],os=d[3];d[2]=g("b");d[3]=g("s");if(d[2]!==ob)d[5]=ob;if(d[3]!==os)d[6]=os;d[4]=Math.floor(g("m"))});
+try{localStorage.setItem("d",JSON.stringify(D.map(d=>[d[2],d[3],d[4],d[5],d[6]])))}catch(e){}
+ref();document.getElementById("am").textContent="✅ ذخیره شد و قیمت‌ها در صفحه به‌روز شدند."}
+function rsA(){DEF.forEach((r,i)=>{D[i][2]=r[0];D[i][3]=r[1];D[i][4]=r[2];D[i][5]=D[i][6]=undefined});try{localStorage.removeItem("d")}catch(e){}rA();ref();document.getElementById("am").textContent="✅ مقدارهای پیش‌فرض برگشت."}
+function tA(){const a=document.getElementById("adm");const h=a.style.display==="none";a.style.display=h?"":"none";if(h)a.scrollIntoView({behavior:"smooth"})}
+ld();rA();rT();
+calc();
+setT("buy");
+</script>
+<script>
+(async()=>{
+const $=id=>document.getElementById(id);
+const api=async(p,m="GET",b)=>{const r=await fetch("/api/"+p,{method:m,headers:{"Content-Type":"application/json"},body:b?JSON.stringify(b):undefined});const j=await r.json().catch(()=>({}));if(!r.ok){const e=new Error(j.error||"خطا در ارتباط با سرور");e.maintenance=!!j.maintenance;throw e}return j};
+let ME=null,CARD="",CARDO="",first=true;
+window.__app={api,get me(){return ME},load:()=>load(),updateMe:user=>{ME=user;ui()},note:t=>{nt.textContent=t}};
+const ST={pending:"در انتظار بررسی",done:"انجام شد ✅",rejected:"رد شد ❌",canceled:"لغو شد"};
+const nt=document.createElement("p");nt.style.cssText="margin:0 0 10px;color:var(--or);line-height:1.8";$("ol").before(nt);
+function applyCoins(cs){window.__coinMeta=cs.map(c=>({...c}));D.splice(0,D.length,...cs.map(c=>[c.e,c.n,c.buy,c.sell,c.stock,undefined,undefined]));$("cc").innerHTML=D.map((d,i)=>`<option value="${i}">${d[0]} ${d[1]}</option>`).join("");if(first||$("adm").style.display==="none")rA();if(first){const k=D.findIndex(d=>d[4]>0);if(k>0)$("cc").value=k}ref();first=false}
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+async function loadStats(){try{const s=await api("stats");$("stU").textContent=f(s.users);$("stT").textContent=f(s.trades);if(s.rating)$("stR").textContent=s.rating.count?f(s.rating.avg)+" ★":"—";$("lbl").innerHTML=s.top.length?s.top.map((l,i)=>`<div class="row"><span><i class="rk">${["🥇","🥈","🥉",f(4),f(5)][i]}</i>${esc(l.n)}</span><em style="color:var(--or)">${f(l.c)} معامله</em></div>`).join(""):'<p class="sub" style="margin:0">هنوز معامله‌ای ثبت نشده.</p>'}catch(e){}}
+window.rO=()=>{$("ol").innerHTML=!ME?'<p class="sub" style="margin:0">برای دیدن سفارش‌ها وارد حساب شوید.</p>':O.length?O.map(o=>`<div class="row"><span>${o.b?"🟢 خرید":"🔴 فروش"} ${o.c}<small>${f(o.q)} عدد${!o.b&&o.feePct?` · خالص ${f(o.netQ||o.q)} عدد`:""} · #${f(o.no||o.id)}${o.u?" · "+esc(o.u):""}${o.n?`<br>${o.b?"گیرنده سکه":"اطلاعات دریافت"}: ${esc(o.n)}`:""}${o.receipts?.length?`<br>رسیدها: ${o.receipts.map((r,i)=>`<a class="receipt-link" target="_blank" rel="noopener" href="${r.data}">${esc(r.name||("رسید "+(i+1)))}</a>`).join(" ")}`:""}</small></span><em style="font-size:.95rem;text-align:left">${f(o.t)} تومان<small>${ST[o.s]||o.s}</small>${o.dc?`<small>تخفیف ${f(o.dc)}٪</small>`:""}${o.s==="done"?(o.r?`<small style="color:var(--or)">${"★".repeat(o.r)}${"☆".repeat(5-o.r)}</small>`:(!ME.admin||o.m?`<small>امتیاز دهید: ${[1,2,3,4,5].map(n=>`<a href="#" data-rate="${n}" data-i="${o.id}" style="color:var(--or);font-size:1.1rem">★</a>`).join(" ")}</small>`:"")):""}${ME.admin&&o.s==="pending"?`<small><a href="#" data-a="done" data-i="${o.id}" style="color:var(--gr)">تأیید</a> · <a href="#" data-a="rejected" data-i="${o.id}" style="color:var(--rd)">رد</a></small>`:""}${ME.admin?`<small><a href="#" data-del-order="${o.id}" style="color:var(--rd)">حذف سفارش</a></small>`:""}${!o.b&&ME.admin?`<small>خالص پس از کارمزد: ${f(o.netQ||o.q)} عدد (${f(o.feePct||0)}٪)</small>`:""}</em></div>`).join(""):'<p class="sub" style="margin:0">هنوز سفارشی ثبت نکرده‌اید.</p>'};
+$("ol").onclick=async e=>{const rt=e.target.closest("a[data-rate]");if(rt){e.preventDefault();try{const review=prompt("اگر مایلید نظر خود را هم بنویسید (اختیاری):","");if(review===null)return;await api("orders/"+rt.dataset.i+"/rate","POST",{stars:+rt.dataset.rate,review});await load();nt.textContent="✅ ممنون از امتیاز و نظر شما"}catch(x){nt.textContent="⚠️ "+x.message}return}const del=e.target.closest("a[data-del-order]");if(del){e.preventDefault();if(!confirm("این سفارش حذف شود؟"))return;try{await api("admin/orders/"+del.dataset.delOrder,"DELETE");await load();nt.textContent="✅ سفارش حذف شد."}catch(x){nt.textContent="⚠️ "+x.message}return}const a=e.target.closest("a[data-a]");if(!a)return;e.preventDefault();try{await api("admin/orders/"+a.dataset.i,"PATCH",{status:a.dataset.a});await load()}catch(x){nt.textContent="⚠️ "+x.message}};
+function setLink(id,u){const a=$(id);if(u){a.href=u;a.target="_blank";a.rel="noopener";a.style.display=""}else a.style.display="none"}
+function applySet(s){setLink("lBale",s.bale);setLink("lRub",s.rubika);setLink("lSup",s.support);setLink("lChan",s.bale||s.rubika);
+$("chCard").style.display=(s.bale||s.rubika)?"":"none";
+if(first||$("adm").style.display==="none"){$("sWebsite").value=s.website||"";$("sBale").value=s.bale||"";$("sRub").value=s.rubika||"";$("sSup").value=s.support||"";$("sCard").value=s.card||"";$("sCO").value=s.cardOwner||"";$("sRules").value=s.rules||""}
+$("cardNote").textContent=s.card?"✅ شماره کارت ذخیره‌شده روی سرور: "+s.card:"⚠️ هنوز شماره کارتی روی سرور ذخیره نشده است.";
+const ls=(s.rules||"").split("\n").map(x=>x.trim()).filter(Boolean);$("ruL").innerHTML=ls.map(l=>`<li>${esc(l)}</li>`).join("");$("rules").style.display=$("ruL").closest(".card").style.display=ls.length?"":"none"}
+window.sS=async()=>{try{const r=await api("admin/settings","POST",{website:$("sWebsite").value,bale:$("sBale").value,rubika:$("sRub").value,support:$("sSup").value,card:$("sCard").value,cardOwner:$("sCO").value,rules:$("sRules").value});if(!("card" in r.settings)||!("rules" in r.settings))throw new Error("سرور قدیمی است. پنجره سیاه را با Ctrl+C ببندید و start.bat را دوباره اجرا کنید.");await load();$("sm").textContent="✅ لینک‌ها ذخیره شد."}catch(x){$("sm").textContent="⚠️ "+x.message}};
+async function load(){try{const c=await api("coins");window.hideMaintenance();CARD=c.card;CARDO=c.cardOwner;window.__app.settings=c.settings||{};$("verNote").textContent="نسخه سرور: "+(c.v||"قدیمی (سرور را دوباره روشن کنید)");applySet(c.settings||{});applyCoins(c.coins||[]);if(ME){try{const r=await api("orders");O.length=0;O.push(...(r.orders||[]))}catch(orderError){O.length=0;nt.textContent="⚠️ دریافت سفارش‌ها ناموفق بود: "+orderError.message}}else O.length=0;rO();loadStats();document.dispatchEvent(new Event("app:loaded"))}catch(e){if(e.maintenance)window.showMaintenance(e.message);throw e}}
+function ui(){const h=document.querySelectorAll("header .header-actions>.b");
+if(ME){h[0].textContent="👤 "+ME.name;h[0].onclick=e=>{e.preventDefault();location.hash="ord"};h[1].textContent="خروج";h[1].onclick=async e=>{e.preventDefault();await api("logout","POST");ME=null;ui();load()};
+let wb=$("headerWallet");if(!wb){wb=document.createElement("a");wb.id="headerWallet";wb.href="#walletTitle";wb.innerHTML='👛 کیف پول <span>—</span>';h[0].insertAdjacentElement("afterend",wb)}wb.style.display="inline-block";
+}else{h[0].textContent="ورود";h[0].onclick=e=>{e.preventDefault();openM("login")};h[1].textContent="ثبت\u200cنام";h[1].onclick=e=>{e.preventDefault();openM("reg")};$("headerWallet")?.remove()}
+const adm=ME&&ME.admin;document.querySelector("footer a").style.display=adm?"":"none";if(!adm)$("adm").style.display="none"}
+const om=window.openM;window.openM=m=>{if(ME&&$("maintenanceScreen")?.style.display!=="flex"){location.hash="ord";return}om(m)};
+window.subM=async()=>{const m=$("mm"),reg=mode==="reg";
+try{const r=await api(reg?"register":"login","POST",{name:$("mn").value,phone:$("mp").value,password:$("mw").value,card:$("mcard").value,ref:$("mf").value});ME=r.user;const access=await api("me");ME=access.user;ui();if(access.maintenance&&!access.maintenance.allowed){closeM();window.showMaintenance(access.maintenance.message);return}window.hideMaintenance();closeM();await load();nt.textContent="✅ خوش آمدید "+ME.name}catch(x){m.style.color="var(--rd)";m.textContent=x.message}};
+window.addO=async()=>{const b=$("cm").value==="buy",i=+$("cc").value,q=Math.floor(+$("cq").value||0);
+if(!ME){om("login");return}if(q<1)return;
+try{const r=await api("orders","POST",{i,mode:b?"buy":"sell",q,info:$("cInfo").value,disc:b?($("cd").value||undefined):undefined});await load();location.hash="ord";
+nt.textContent=`✅ سفارش ${f(r.order.no||r.order.id)}# ثبت شد. `+(b?`مبلغ ${f(r.order.t)} تومان ${CARD?`را به کارت ${CARD} ${CARDO} واریز کنید و رسید را برای پشتیبانی بفرستید.`:"باید واریز شود، اما شماره کارت هنوز ثبت نشده است؛ لطفاً با پشتیبانی تماس بگیرید."}`:"سکه‌ها را برای پشتیبانی ارسال کنید تا مبلغ به حساب شما واریز شود.")}catch(x){nt.textContent="⚠️ "+x.message;calc()}};
+window.sA=async()=>{const rows=D.map((d,i)=>[+$("a"+i+"b").value,+$("a"+i+"s").value,+$("a"+i+"m").value]);
+try{await api("admin/coins","POST",{rows});await load();$("am").textContent="✅ ذخیره شد و برای همه به‌روز شد."}catch(x){$("am").textContent="⚠️ "+x.message}};
+const ph=()=>{$("cInfo").placeholder=$("cm").value==="buy"?"موبایل شما برای دریافت سکه (09123456789)":"شماره کارت ۱۶ رقمی برای دریافت وجه"};$("cInfo").inputMode="numeric";$("cm").addEventListener("change",ph);ph();
+window.rsA=async()=>{await load();rA();$("am").textContent="مقادیر دوباره از سرور خوانده شد."};
+let bootAccess=null;try{bootAccess=await api("me");ME=bootAccess.user}catch(e){}
+ui();if(bootAccess&&bootAccess.maintenance&&!bootAccess.maintenance.allowed){window.showMaintenance(bootAccess.maintenance.message)}else{try{await load()}catch(e){if(!e.maintenance)nt.textContent="⚠️ بارگذاری سایت ناموفق بود: "+e.message}}
+setInterval(()=>load().catch(()=>{}),30000);
+})();
+</script>
+
+<script>
+(()=>{
+const $=id=>document.getElementById(id),f=n=>Number(n).toLocaleString("fa-IR");
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const COL=["#e8b95d","#47d6a0","#5b8def","#b47aea","#ff7185","#4fc3d9","#f09a5a","#8fd16a","#d9d46a","#6fa0c9","#c78a8a","#7fd1b9"];
+let LY=null,spinning=false,rot=0,asked=false,filled=false;
+const A=()=>window.__app;
+const rp=new URLSearchParams(location.search).get("ref");
+if(rp)$("mf").value=rp.toUpperCase().slice(0,20);
+
+/* قیمت با کد تخفیف در ماشین‌حساب */
+const oc=window.calc;
+window.calc=function(){oc();const settings=A()?.settings||{};const q=Math.max(0,Math.floor(+$ ("cq").value||0));const buy=$("cm").value==="buy";const min=Math.max(1,+(settings.minOrder||200));$("cq").min=String(min);if(q>0&&q<min){$("cs").textContent="حداقل تعداد سفارش: "+f(min)+" عدد";$("cr").textContent="—";}else if(!buy&&q>0&&(+(settings.sellFeePct||0))>0){const net=Math.floor(q*(1-(+settings.sellFeePct)/100)+1e-9);const coin=D[$("cc").value];$("cr").textContent=f(Math.round(net*coin[3]*100)/100)+" تومان";$("cs").textContent="پس از کسر کارمزد "+f(settings.sellFeePct)+"٪، تعداد خالص: "+f(net)+" عدد";}const cd=$("cd");if(!cd)return;cd.style.display=buy&&cd.options.length>1?"":"none";
+if(buy&&cd.value){const pct=+cd.selectedOptions[0].dataset.pct,d=D[$("cc").value],q=Math.max(0,+$("cq").value||0);
+$("cr").textContent=f(Math.round(q*d[2]*(1-pct/100)*100)/100)+" تومان";
+if(!(q>d[4]))$("cs").textContent="با کد تخفیف "+f(pct)+"٪ (قیمت هر عدد: "+f(d[2])+" تومان)"}};
+const _calcPaymentRefresh=window.calc;window.calc=function(){_calcPaymentRefresh();if(typeof updatePaymentCard==="function")updatePaymentCard()};
+
+function fillDisc(){const cd=$("cd");if(!cd)return;const keep=cd.value,ds=LY?LY.discounts:[];
+cd.innerHTML='<option value="">بدون کد تخفیف</option>'+ds.map(d=>`<option value="${esc(d.code)}" data-pct="${d.pct}">کد ${esc(d.code)} — ${f(d.pct)}٪ تخفیف</option>`).join("");
+if(ds.some(d=>d.code===keep))cd.value=keep;window.calc()}
+
+function msg(t){const m=$("lm");if(m)m.textContent=t}
+function wheelCSS(w){const t=w.reduce((s,p)=>s+p.w,0);let a=0;return w.map((p,i)=>{const s=a;a+=p.w/t*360;return COL[i%COL.length]+" "+s+"deg "+a+"deg"}).join(",")}
+function render(){
+const box=$("loyc");if(!box||spinning)return;const a=A();
+if(!a||!a.me){box.innerHTML='<p class="sub" style="margin:0">برای دیدن کوپن‌ها و جایزه‌ها وارد حساب شوید.</p>';return}
+if(!LY){box.innerHTML='<p class="sub" style="margin:0">در حال دریافت...</p>';return}
+const c=LY.cfg,tw=c.wheel.reduce((s,p)=>s+p.w,0),link=location.origin+"/?ref="+LY.code;
+const legend=c.wheel.map((p,i)=>`<span><i style="background:${COL[i%COL.length]}"></i>${esc(p.l)} (${f(Math.round(p.w/tw*1000)/10)}٪)</span>`).join("");
+box.innerHTML=`<div class="loy">
+<div class="bal"><small style="color:var(--mut)">موجودی کوپن شما</small><b>${f(LY.coupons)}</b><small style="color:var(--mut)">هر معامله موفق ${f(c.perTrade)} کوپن · هر دعوت ${f(c.perReferral)} کوپن</small><div id="lm" style="min-height:1.6em;margin-top:4px"></div></div>
+<div class="box"><b>👥 دعوت دوستان</b><div class="refc"><span>کد معرف شما: <code>${esc(LY.code)}</code></span><button class="b" id="cpL">📋 کپی لینک دعوت</button></div><small>هر دوستی که با کد یا لینک شما ثبت‌نام کند، ${f(c.perReferral)} کوپن می‌گیرید. تا الان ${f(LY.invited)} نفر با کد شما ثبت‌نام کرده‌اند.</small></div>
+${c.discCost>0?`<div class="box"><b>🏷️ کد تخفیف خرید</b><small>با ${f(c.discCost)} کوپن، یک کد ${f(c.discPct)}٪ تخفیف برای یک سفارش خرید بگیرید.</small><button class="b p" id="bDisc" ${LY.coupons<c.discCost?"disabled":""}>دریافت کد تخفیف (${f(c.discCost)} کوپن)</button></div>`:""}
+${c.spinCost>0&&c.wheel.length>1?`<div class="box"><b>🎡 گردونه شانس</b><div class="wh"><div class="disc" id="whd" style="background:conic-gradient(${wheelCSS(c.wheel)});transform:rotate(${rot}deg)"></div></div><div class="lg">${legend}</div><button class="b p" id="bSpin" ${LY.coupons<c.spinCost?"disabled":""}>چرخاندن گردونه (${f(c.spinCost)} کوپن)</button><div id="spR" style="text-align:center;min-height:1.6em"></div></div>`:""}
+<div class="box"><b>🎟️ کدهای تخفیف من</b>${LY.discounts.length?LY.discounts.map(d=>`<div class="row"><span><code>${esc(d.code)}</code></span><em style="font-size:.95rem">${f(d.pct)}٪ تخفیف</em></div>`).join("")+"<small>موقع ثبت سفارش خرید، در ماشین‌حساب انتخابش کنید.</small>":"<small>فعلاً کدی ندارید.</small>"}</div>
+</div>`;
+$("cpL").onclick=async()=>{try{await navigator.clipboard.writeText(link);msg("✅ لینک دعوت کپی شد.")}catch(e){prompt("لینک دعوت را کپی کنید:",link)}};
+if($("bDisc"))$("bDisc").onclick=buyDisc;
+if($("bSpin"))$("bSpin").onclick=spin}
+
+async function buyDisc(){try{LY=await A().api("redeem","POST",{});render();fillDisc();msg("✅ کد تخفیف به «کدهای تخفیف من» اضافه شد.")}catch(x){msg("⚠️ "+x.message)}}
+function prizeText(p){return p.t==="none"?"😕 این بار شانس نبود؛ دوباره امتحان کنید.":p.t==="coupons"?"🎉 برنده شدید: "+esc(p.l):"🎉 برنده شدید: "+esc(p.l)+" — در «کدهای تخفیف من» اضافه شد."}
+async function spin(){const out=$("spR");$("bSpin").disabled=true;$("bDisc")&&($("bDisc").disabled=true);spinning=true;out.textContent="";
+try{const r=await A().api("spin","POST",{});
+const w=LY.cfg.wheel,t=w.reduce((s,p)=>s+p.w,0);let st=0;for(let k=0;k<r.i;k++)st+=w[k].w/t*360;
+const tgt=st+w[r.i].w/t*360*(0.15+Math.random()*0.7);
+rot=(Math.floor(rot/360)+6)*360+(360-tgt);
+$("whd").style.transform="rotate("+rot+"deg)";
+setTimeout(()=>{spinning=false;LY=r;render();fillDisc();const o=$("spR");if(o)o.innerHTML=prizeText(r.prize)},4400)}
+catch(x){spinning=false;out.textContent="⚠️ "+x.message;render();const o=$("spR");if(o)o.textContent="⚠️ "+x.message}}
+
+/* بخش مدیر */
+function adminForm(){const a=A(),adm=$("adm");if(!a||!a.me||!a.me.admin||!a.settings||!adm)return;
+if(!$("lyA")){const d=document.createElement("div");d.id="lyA";
+d.innerHTML=`<h4 style="margin:22px 0 6px">🎁 تنظیمات کوپن و جایزه</h4><p class="sub" style="text-align:right;margin:0 0 8px">مقدار صفر برای «هزینه»، همان بخش را غیرفعال می‌کند.</p>
+<div class="calc">
+<label class="lbl">کوپن به‌ازای هر معامله موفق<input id="lyT" type="number" min="0"></label>
+<label class="lbl">کوپن به‌ازای هر دعوت (لحظه ثبت‌نام دعوت‌شده)<input id="lyR" type="number" min="0"></label>
+<label class="lbl">حداکثر دعوت پاداش‌دار برای هر کاربر (ضد سوءاستفاده)<input id="lyC" type="number" min="0"></label>
+<label class="lbl">هزینه کد تخفیف (کوپن)<input id="lyDC" type="number" min="0"></label>
+<label class="lbl">درصد تخفیف کد (۱ تا ۹۰)<input id="lyDP" type="number" min="1" max="90"></label>
+<label class="lbl">هزینه هر چرخش گردونه (کوپن)<input id="lySC" type="number" min="0"></label>
+<label class="lbl">جایزه‌های گردونه — هر خط: برچسب|نوع|مقدار|شانس<textarea id="lyW" rows="7" dir="rtl" style="font-family:inherit"></textarea></label>
+<p style="margin:0;font-size:.8rem;color:var(--mut)">نوع: none (پوچ) یا coupons (کوپن) یا discount (کد تخفیف درصدی). «شانس» یک عدد است؛ هرچه بزرگ‌تر، احتمال بیشتر (اندازه هر قسمت گردونه هم همین‌قدر می‌شود). مثال: <span dir="ltr">تخفیف ۱۰٪|discount|10|5</span></p>
+<button class="b p" id="lyS">ذخیره تنظیمات کوپن</button><p id="lyM" style="margin:0"></p>
+<h4 style="margin:10px 0 0">➕ تغییر دستی کوپن یک کاربر</h4>
+<input id="lyPh" dir="ltr" inputmode="numeric" placeholder="شماره موبایل کاربر">
+<input id="lyDl" dir="ltr" inputmode="numeric" placeholder="تعداد (برای کم کردن منفی بنویسید، مثل -3)">
+<button class="b" id="lyA2">اعمال</button><p id="lyM2" style="margin:0"></p></div>`;
+( $("rewardEditor") || adm ).appendChild(d);
+$("lyS").onclick=async()=>{const m=$("lyM");try{await a.api("admin/loyalty","POST",{perTrade:$("lyT").value,perReferral:$("lyR").value,refCap:$("lyC").value,discCost:$("lyDC").value,discPct:$("lyDP").value,spinCost:$("lySC").value,wheel:$("lyW").value});await a.load();m.style.color="var(--gr)";m.textContent="✅ ذخیره شد."}catch(x){m.style.color="var(--rd)";m.textContent="⚠️ "+x.message}};
+$("lyA2").onclick=async()=>{const m=$("lyM2");try{const r=await a.api("admin/coupons","POST",{phone:$("lyPh").value,delta:$("lyDl").value});m.style.color="var(--gr)";m.textContent="✅ موجودی "+r.name+": "+f(r.coupons)+" کوپن"}catch(x){m.style.color="var(--rd)";m.textContent="⚠️ "+x.message}};
+filled=false}
+if(adm.style.display==="none"||!filled){const L=a.settings.loyalty||{};
+$("lyT").value=L.perTrade;$("lyR").value=L.perReferral;$("lyC").value=L.refCap;$("lyDC").value=L.discCost;$("lyDP").value=L.discPct;$("lySC").value=L.spinCost;
+$("lyW").value=(L.wheel||[]).map(p=>[p.l,p.t,p.v,p.w].join("|")).join("\n");filled=true}}
+
+async function refresh(){if(spinning)return;const a=A();
+if(a&&a.me){try{LY=await a.api("loyalty")}catch(e){}}else LY=null;
+render();fillDisc();adminForm();
+if(!asked){asked=true;if(rp&&!(a&&a.me))window.openM("reg")}}
+document.addEventListener("app:loaded",refresh);
+})();
+</script>
+
+<script>
+(()=>{
+const $=id=>document.getElementById(id), f=n=>Number(n||0).toLocaleString('fa-IR'), esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const A=()=>window.__app; let wallet=null, adminLoaded=false, coinRows=[];
+async function filesToData(input){const fs=[...(input.files||[])];if(!fs.length)throw Error('حداقل یک فایل رسید انتخاب کنید.');if(fs.length>5)throw Error('حداکثر ۵ فایل مجاز است.');const out=[];for(const file of fs){if(!['image/jpeg','image/png','image/webp','application/pdf'].includes(file.type))throw Error('فقط تصویر JPG/PNG/WEBP یا PDF مجاز است.');if(file.size>2.8*1024*1024)throw Error('حجم هر فایل حداکثر ۲٫۸ مگابایت است.');const data=await new Promise((ok,no)=>{const r=new FileReader();r.onload=()=>ok(r.result);r.onerror=()=>no(Error('خواندن فایل ناموفق بود.'));r.readAsDataURL(file)});const result=await A().api('receipts/upload','POST',{name:file.name,type:file.type,data});out.push(result.receipt)}return out}
+function receiptLinks(arr){return (arr||[]).map((r,i)=>`<a class="receipt-link" target="_blank" rel="noopener" href="${r.data}">📎 ${esc(r.name||('رسید '+(i+1)))}</a>`).join('')||'—'}
+async function walletLoad(){if(!A()?.me){wallet=null;$('walletBox').innerHTML='<p class="sub">برای مشاهده کیف پول وارد حساب شوید.</p>';return}try{wallet=await A().api('wallet');walletRender();const badge=$('headerWallet');if(badge)badge.innerHTML=`👛 کیف پول <span>موجودی <strong>${f(wallet.balance)} تومان</strong></span>`}catch(e){const badge=$('headerWallet');if(badge)badge.innerHTML='👛 کیف پول <span>موجودی در دسترس نیست</span>';$('walletBox').textContent='⚠️ '+e.message}}
+function walletRender(){if(!wallet)return;const log=wallet.log||[];$('walletBox').innerHTML=`<div class="box"><small>موجودی قابل استفاده</small><div class="wallet-balance">${f(wallet.balance)} تومان</div></div><div class="wallet-actions"><button class="b p" id="wTopBtn">➕ افزایش موجودی</button><button class="b" id="wOutBtn">⬇️ درخواست برداشت</button></div><div id="wForm" class="box" style="margin-top:12px"></div><h4 style="margin-top:18px">📜 گردش کیف پول</h4>${(wallet.requests||[]).length?`<h4>درخواست‌های اخیر</h4>${wallet.requests.map(r=>`<div class="row"><span>${r.kind==='topup'?'افزایش موجودی':'برداشت'} · ${f(r.amount)} تومان<small>شماره درخواست: #${r.no||r.id} · ${new Date(r.date).toLocaleString('fa-IR')}</small></span><em>${r.status==='pending'?'در انتظار تأیید':r.status==='done'?'تأیید شد':'رد شد'}</em></div>`).join('')}`:''}<h4 style="margin-top:14px">گردش مالی</h4>${log.length?log.map(x=>`<div class="row"><span>${esc(x.reason)}<small>${new Date(x.date).toLocaleString('fa-IR')}</small></span><em style="color:${x.type==='credit'?'var(--gr)':'var(--rd)'}">${x.type==='credit'?'+':'−'}${f(x.amount)} تومان</em></div>`).join(''):'<p class="sub">تراکنشی ثبت نشده است.</p>'}`;
+$('wTopBtn').onclick=()=>{$('wForm').innerHTML=`<h4>افزایش موجودی کیف پول</h4><p class="sub" style="text-align:right">مبلغ را به کارت ${esc(A().settings?.walletCard||'مدیر هنوز شماره کارت را تنظیم نکرده')} واریز کنید و رسید را بارگذاری کنید.</p><input id="wAmount" type="number" min="1000" placeholder="مبلغ به تومان"><label class="lbl">رسیدهای پرداخت (تصویر یا PDF، حداکثر ۵ فایل)<input id="wFiles" type="file" multiple accept="image/jpeg,image/png,image/webp,application/pdf"></label><button class="b p" id="wSendTop">ارسال درخواست افزایش</button><p id="wMsg"></p>`;$('wSendTop').onclick=async()=>{try{const receipts=await filesToData($('wFiles'));const result=await A().api('wallet/topup','POST',{amount:$('wAmount').value,receipts});$('wMsg').textContent='✅ درخواست برای بررسی مدیر ارسال شد.';$('wForm').innerHTML=`درخواست شماره #${result.request?.no||result.request?.id||''} ثبت شد و پس از تأیید مدیر، موجودی افزایش می‌یابد.`;await walletLoad()}catch(e){$('wMsg').textContent='⚠️ '+e.message}}};
+$('wOutBtn').onclick=()=>{$('wForm').innerHTML=`<h4>درخواست برداشت</h4><input id="wOutAmount" type="number" min="${A().settings?.minWithdraw||1000}" placeholder="حداقل ${f(A().settings?.minWithdraw||1000)} تومان"><input id="wOutCard" dir="ltr" inputmode="numeric" maxlength="19" placeholder="شماره کارت مقصد ۱۶ رقمی"><button class="b p" id="wSendOut">ثبت درخواست برداشت</button><p id="wOutMsg"></p>`;$('wSendOut').onclick=async()=>{try{await A().api('wallet/withdraw','POST',{amount:$('wOutAmount').value,card:$('wOutCard').value});$('wOutMsg').textContent='✅ درخواست برداشت برای تأیید مدیر ثبت شد.';await walletLoad()}catch(e){$('wOutMsg').textContent='⚠️ '+e.message}}};}
+function updatePaymentCard(){
+ const buy=$('cm').value==='buy', cardPay=buy&&$('buyPay').value==='card', box=$('buyCardPayment');
+ if(!box)return;
+ box.style.display=cardPay?'block':'none';
+ const st=A()?.settings||{};
+ if(cardPay){
+  $('buyShopCard').textContent=st.card||'شماره کارت در تنظیمات مدیریت ثبت نشده است';
+  $('buyShopOwner').textContent=st.cardOwner||'نام صاحب کارت در تنظیمات مدیریت ثبت نشده است';
+  $('buyShopAmount').textContent=$('cr').textContent||'—';
+ }
+ const btn=$('orderSubmitBtn');
+ if(btn)btn.textContent=buy?(cardPay?'ارسال رسید و ثبت سفارش ←':'ثبت سفارش و پرداخت از کیف پول ←'):'ثبت سفارش فروش ←';
+}
+function digitsOnly(value){
+ return String(value||'').replace(/[۰-۹]/g,c=>String(c.charCodeAt(0)-1776)).replace(/[٠-٩]/g,c=>String(c.charCodeAt(0)-1632)).replace(/[^0-9]/g,'');
+}
+async function copyShopNumber(value,button){
+ const number=digitsOnly(value);
+ if(!number){if(button)button.textContent='شماره ثبت نشده';return}
+ const original=button?.textContent||'📋 کپی شماره';
+ try{
+  if(navigator.clipboard&&window.isSecureContext)await navigator.clipboard.writeText(number);
+  else {const area=document.createElement('textarea');area.value=number;area.style.position='fixed';area.style.opacity='0';document.body.appendChild(area);area.select();const ok=document.execCommand('copy');area.remove();if(!ok)throw new Error('copy failed')}
+  if(button){button.textContent='✅ کپی شد';setTimeout(()=>button.textContent=original,1600)}
+ }catch(e){window.prompt('شماره بدون خط تیره را کپی کنید:',number)}
+}
+$('copyBuyShopCard')?.addEventListener('click',()=>copyShopNumber($('buyShopCard').textContent,$('copyBuyShopCard')));
+$('copyCoinDestination')?.addEventListener('click',()=>copyShopNumber(window.__coinMeta?.[+$('cc').value]?.destination,$('copyCoinDestination')));
+function showOrderReceiptError(message){
+ const el=$('orderReceiptError');
+ if(!el)return;
+ el.textContent=message||'';
+ el.style.display=message?'block':'none';
+ if(message){el.scrollIntoView({behavior:'smooth',block:'center'});$('orderReceipts')?.focus({preventScroll:true});}
+}
+async function orderSubmit(){
+ const buy=$('cm').value==='buy',pay=$('buyPay').value,q=Math.floor(+$('cq').value||0),i=+$('cc').value;
+ if(!A()?.me){window.openM('login');return}
+ showOrderReceiptError('');
+ $('tradeMessage').style.display='none';$('tradeMessage').textContent='';
+ const receiptRequired=!buy||pay==='card';
+ if(receiptRequired&&!($('orderReceipts')?.files?.length)){
+  showOrderReceiptError(buy?'⚠️ هنوز رسید پرداخت را انتخاب نکرده‌اید. لطفاً تصویر یا PDF رسید کارت‌به‌کارت را بارگذاری کنید، سپس دوباره «ثبت سفارش» را بزنید.':'⚠️ لطفاً رسید ارسال سکه را انتخاب کنید.');
+  return;
+ }
+ try{
+  let receipts=[];
+  if(receiptRequired) receipts=await filesToData($('orderReceipts'));
+  const r=await A().api('orders','POST',{i,mode:buy?'buy':'sell',q,info:$('cInfo').value,disc:buy?($('cd').value||undefined):undefined,pay,payout:$('sellPayout').value,receipts});
+  await A().load();await walletLoad();location.hash='ord';
+  const tradeMessage=$('tradeMessage');
+  tradeMessage.textContent=`✅ سفارش ${f(r.order.no||r.order.id)} ثبت شد. `+(buy?(pay==='wallet'?'مبلغ از کیف پول کسر شد؛ در صورت رد سفارش، تمام مبلغ به کیف پول برمی‌گردد.':`رسید پرداخت ثبت شد. سفارش به مبلغ ${f(r.order.t)} تومان در انتظار بررسی مدیریت است.`):($('sellPayout').value==='wallet'?'پس از تأیید، مبلغ به کیف پول شما اضافه می‌شود.':'پس از تأیید، مبلغ به کارت شما واریز می‌شود.'));
+  tradeMessage.style.display='block';
+  $('orderReceipts').value='';
+ }catch(e){showOrderReceiptError('⚠️ '+e.message);A().note('⚠️ '+e.message)}
+}
+$('orderReceipts')?.addEventListener('change',()=>showOrderReceiptError(''));
+window.addO=orderSubmit;
+function tradeFields(){
+ const buy=$('cm').value==='buy';
+ $('buyPayBox').style.display=buy?'':'none';
+ $('sellPayoutBox').style.display=buy?'none':'';
+ $('orderReceipts').closest('.lbl').style.display=(buy&&$('buyPay').value==='wallet')?'none':'';
+ const coin=window.__coinMeta?.[+$('cc').value];
+ const hasDestination=!!(coin?.destination);
+ $('sellDestinationBox').style.display=(!buy&&hasDestination)?'flex':'none';
+ $('coinDestination').textContent=hasDestination?'شماره فروشگاه برای ارسال سکه: '+coin.destination:'';
+ $('copyCoinDestination').style.display=(!buy&&hasDestination)?'inline-flex':'none';
+ const sellCardAllowed=!!A()?.settings?.sellCardAllowed;
+ const payoutSelect=$('sellPayout');
+ if(!buy&&!sellCardAllowed){payoutSelect.value='wallet';payoutSelect.querySelector('option[value="card"]').disabled=true;const bank=A()?.settings?.detectedCardBank?.name;$('sellPayoutHint').textContent=bank?`بانک کارت شما (${bank}) توسط مدیریت برای دریافت کارت‌به‌کارت فعال نشده؛ فقط کیف پول در دسترس است.`:'بانک کارت ثبت‌شده شما شناسایی نشد یا توسط مدیریت فعال نشده؛ فقط کیف پول در دسترس است.';}else{payoutSelect.querySelector('option[value="card"]').disabled=false;$('sellPayoutHint').textContent='بانک کارت ثبت‌شده شما مجاز است؛ در صورت انتخاب کارت‌به‌کارت، مبلغ به همان کارت واریز می‌شود.';}
+ const hideSellCard=(!buy&&payoutSelect.value==='wallet');
+ $('cInfo').style.display=hideSellCard?'none':'';
+ if(hideSellCard)$('cInfo').value='';
+ else if(!buy&&sellCardAllowed)$('cInfo').value=A()?.me?.card||'';
+ $('cInfo').placeholder=buy?'شماره موبایل شما برای دریافت سکه (09123456789)':(payoutSelect.value==='card'?'شماره کارت ثبت‌شده شما':'');
+ updatePaymentCard();
+}
+$('cm').addEventListener('change',tradeFields);$('cc').addEventListener('change',tradeFields);$('sellPayout')?.addEventListener('change',tradeFields);$('buyPay')?.addEventListener('change',tradeFields);
+tradeFields();document.addEventListener('app:loaded',()=>{updatePaymentCard();tradeFields()});
+$('cq').addEventListener('input',updatePaymentCard);$('cd').addEventListener('change',updatePaymentCard);
+// اعتبارسنجی فرم ثبت‌نام در سرور انجام می‌شود تا ترتیب خطاها درست باشد.
+// پنل مدیریت مرتب و نزدیک بالای سایت
+const adm=$('adm');if(adm){const header=document.querySelector('header');header.insertAdjacentElement('afterend',adm);adm.style.display='none';const footLink=document.querySelector('footer a');if(footLink)footLink.style.display='none';}
+function addAdminSections(){
+ if(!A()?.me?.admin||!adm)return;
+ let topBtn=$('adminTopBtn');
+ if(!topBtn){topBtn=document.createElement('button');topBtn.id='adminTopBtn';topBtn.className='b';topBtn.textContent='⚙️ مدیریت';document.querySelector('header .header-actions').appendChild(topBtn);topBtn.onclick=()=>{adm.style.display=adm.style.display==='none'?'':'none';if(adm.style.display!=='none')adm.scrollIntoView({behavior:'smooth'})}}
+ topBtn.style.display=''; if($('adminShell'))return;
+ $('al').style.display='';
+ const settings=adm.querySelector('.calc'); const settingsHead=settings?.previousElementSibling; const settingsIntro=settingsHead?.previousElementSibling;
+ const shell=document.createElement('div');shell.id='adminShell';
+ shell.innerHTML=`<div class="admin-nav" id="adminNav"><button class="b on" data-pane="customers">👥 مشتریان</button><button class="b" data-pane="orders">📦 سفارش‌ها</button><button class="b" data-pane="coins">🪙 انواع سکه</button><button class="b" data-pane="wallet">👛 کیف پول</button><button class="b" data-pane="pricing">💰 قیمت و کارمزد</button><button class="b" data-pane="rewards">🎁 کوپن و گردونه</button><button class="b" data-pane="bale">🤖 ربات‌های بله و روبیکا</button><button class="b" data-pane="maintenance">🛠️ تعمیر / بروزرسانی</button><button class="b" data-pane="settings">⚙️ تنظیمات سایت</button></div><div class="admin-pane" data-view="customers"><h4>👥 مدیریت مشتریان</h4><input id="custSearch" placeholder="جست‌وجو با نام یا شماره موبایل"><div id="customerList">در حال دریافت...</div></div><div class="admin-pane" data-view="orders"><h4>📦 مدیریت سفارش‌ها</h4><div id="adminOrderList">در حال دریافت سفارش‌ها...</div></div><div class="admin-pane" data-view="coins"><h4>🪙 مدیریت انواع سکه</h4><p class="sub">شماره مقصد در این قسمت شماره موبایل ۱۱ رقمی است.</p><div id="coinManager"></div><button class="b" id="addCoin">＋ افزودن نوع سکه</button> <button class="b p" id="saveCoins">ذخیره تغییرات</button><p id="coinMsg"></p></div><div class="admin-pane" data-view="wallet"><h4>👛 درخواست‌های کیف پول</h4><div id="walletRequests">در حال دریافت...</div></div><div class="admin-pane" data-view="pricing"><h4>💰 قیمت‌ها و محدودیت سفارش</h4><div id="priceEditor"><p class="sub" style="text-align:right">قیمت خرید، قیمت فروش، موجودی، نام و شماره مقصد هر نوع سکه را از بخش «انواع سکه» تنظیم کنید.</p><button type="button" class="b" onclick="showAdminPane('coins')">رفتن به مدیریت انواع سکه ←</button></div><label class="lbl">حداقل تعداد خرید یا فروش سکه<input id="minOrderInput" type="number" min="1" max="1000000"></label><label class="lbl">کارمزد فروش سکه (درصد)<small class="sub">این درصد فقط از تعداد سکه‌های فروش کسر می‌شود؛ تعداد خالص به عدد صحیح پایین‌تر گرد می‌شود و مبلغ پرداختی هم بر اساس همان تعداد خالص محاسبه می‌شود.</small><input id="sellFeeInput" type="number" min="0" max="90" step="0.1"></label><label class="lbl">حداقل برداشت از کیف پول (تومان)<small class="sub">درخواست برداشت کمتر از این مبلغ ثبت نمی‌شود.</small><input id="minWithdrawInput" type="number" min="1" max="100000000"></label><div class="lbl"><strong>🏦 بانک‌های مجاز برای دریافت وجه فروش</strong><small class="sub" style="display:block">بانک کارت مشتری به‌صورت خودکار از پیش‌شماره کارت تشخیص داده می‌شود. کارت‌هایی که با 621986 شروع می‌شوند همیشه مجازند. با خاموش‌کردن محدودیت، همه کارت‌ها مجاز می‌شوند.</small><label style="display:flex;align-items:center;gap:9px;margin:12px 0"><input id="sellBankRestrictionEnabled" type="checkbox" checked><span>فعال بودن محدودیت بانک‌ها</span></label><div id="sellBankOptions" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:9px;margin-top:12px"></div></div><button class="b p" id="saveLimits">ذخیره قیمت و محدودیت‌ها</button><p id="limitMsg"></p></div><div class="admin-pane" data-view="rewards"><h4>🎁 کوپن و گردونه</h4><div id="rewardEditor"></div></div><div class="admin-pane" data-view="bale"><h4>🤖 اتصال ربات‌های بله و روبیکا</h4><div id="baleEditor">در حال دریافت تنظیمات...</div></div><div class="admin-pane" data-view="maintenance"><h4>🛠️ حالت تعمیر و بروزرسانی سایت</h4><p class="sub">با فعال‌کردن این حالت، سایت برای همه به‌جز مدیر و شماره‌های مجاز بسته می‌شود. شماره مدیر همیشه دسترسی دارد.</p><label class="lbl" style="display:flex;align-items:center;gap:10px"><input type="checkbox" id="maintenanceEnabled"><strong>فعال‌سازی حالت تعمیر / بروزرسانی</strong></label><label class="lbl">شماره موبایل کاربران مجاز<small class="sub" style="display:block">هر شماره موبایل را در یک خط وارد کن. این کاربران همراه مدیر می‌توانند سایت را کامل ببینند و استفاده کنند.</small><textarea id="maintenancePhones" rows="6" dir="ltr" placeholder="09123456789&#10;09351234567"></textarea></label><label class="lbl">پیام نمایش داده‌شده برای سایر کاربران<textarea id="maintenanceMessage" rows="3">سایت در حال تعمیر یا بروزرسانی است. لطفاً بعداً مراجعه کنید.</textarea></label><button class="b p" id="saveMaintenance">💾 ذخیره تنظیمات تعمیر</button><p id="maintenanceAdminMsg" aria-live="polite"></p></div><div class="admin-pane" data-view="settings"><h4>⚙️ تنظیمات عمومی سایت</h4><div id="settingsEditor"></div></div>`;
+ adm.appendChild(shell);
+ // انتقال فرم‌های قدیمی به بخش مخصوص خودشان
+ $('al').style.display='none'; const legacySave=adm.querySelector('button[onclick="sA()"]')?.parentElement;if(legacySave)legacySave.style.display='none';
+ if($('lyA'))$('rewardEditor').appendChild($('lyA'));
+ if(settingsIntro)$('settingsEditor').appendChild(settingsIntro); if(settingsHead)$('settingsEditor').appendChild(settingsHead); if(settings)$('settingsEditor').appendChild(settings);
+ const sm=adm.querySelector('#sm'); if(sm && settings) $('settingsEditor').appendChild(sm);
+ const settingSave=settings?.querySelector('button[onclick="sS()"]');
+ $('adminNav').querySelectorAll('[data-pane]').forEach(btn=>btn.onclick=()=>showAdminPane(btn.dataset.pane));
+ function showAdminPane(name){$('adminNav').querySelectorAll('[data-pane]').forEach(b=>b.classList.toggle('on',b.dataset.pane===name));shell.querySelectorAll('[data-view]').forEach(v=>{v.style.display=v.dataset.view===name?'block':'none'});}
+ window.showAdminPane=showAdminPane; showAdminPane('customers');
+ loadAdminOrders();
+ loadBaleSettings();
+ loadMaintenanceSettings();
+ $('custSearch').oninput=()=>renderCustomers(window.__customers||[]);loadCustomers();loadWalletRequests();loadCoinManager();
+ $('addCoin').onclick=()=>{coinRows.push({e:'🪙',n:'سکه جدید',buy:0,sell:0,stock:0,active:true,destination:''});renderCoinManager()};$('saveCoins').onclick=saveCoins;
+ $('minOrderInput').value=A().settings.minOrder||200;$('sellFeeInput').value=A().settings.sellFeePct||0;$('minWithdrawInput').value=A().settings.minWithdraw||1000;
+ const bankBox=$('sellBankOptions'), bankOptions=A().settings.sellBankOptions||[], selectedBanks=A().settings.sellAllowedBanks||[];
+ $('sellBankRestrictionEnabled').checked=A().settings.sellBankRestrictionEnabled!==false;
+ bankBox.innerHTML=bankOptions.map(bank=>`<label style="display:flex;align-items:center;gap:8px;padding:9px 11px;border:1px solid var(--line,#29415b);border-radius:10px;background:rgba(255,255,255,.03)"><input type="checkbox" class="sell-bank-check" value="${bank.id}" ${selectedBanks.includes(bank.id)?'checked':''}><span>${bank.name}</span></label>`).join('');
+ $('saveLimits').onclick=async()=>{try{const st=A().settings||{},sellAllowedBanks=[...document.querySelectorAll('.sell-bank-check:checked')].map(x=>x.value);await A().api('admin/settings','POST',{website:st.website||'',bale:st.bale||'',rubika:st.rubika||'',support:st.support||'',card:st.card||'',walletCard:st.walletCard||'',cardOwner:st.cardOwner||'',rules:st.rules||'',minOrder:$('minOrderInput').value,sellFeePct:$('sellFeeInput').value,minWithdraw:$('minWithdrawInput').value,sellAllowedBanks,sellBankRestrictionEnabled:$('sellBankRestrictionEnabled').checked});await A().load();$('limitMsg').textContent='✅ محدودیت بانک‌ها ذخیره شد.'}catch(e){$('limitMsg').textContent='⚠️ '+e.message}};
+}
+
+async function loadBaleSettings(){
+ const box=$('baleEditor'); if(!box)return;
+ try{
+  const r=await A().api('admin/bale'); const c=r.config||{};
+  box.innerHTML=`<p class="sub">توکن فقط در سرور ذخیره می‌شود و بعد از ذخیره دوباره نمایش داده نمی‌شود. ربات را در کانال و گروه به‌عنوان مدیر اضافه کنید و اجازه ارسال و ویرایش پیام بدهید.</p>
+  <h4>💙 ربات بله</h4>
+  <label class="lbl">توکن ربات بله<input id="baleToken" type="password" autocomplete="new-password" placeholder="${c.tokenSet?'توکن ثبت شده؛ برای تغییر، توکن جدید وارد کنید':'توکن ربات بله'}"></label>
+  <label class="lbl">شناسه کانال بله (اختیاری)<input id="baleChannel" dir="ltr" placeholder="@channel یا شناسه عددی" value="${esc(c.channelId||'')}"></label>
+  <label class="lbl">شناسه گروه بله (اختیاری)<input id="baleGroup" dir="ltr" placeholder="@group یا شناسه عددی" value="${esc(c.groupId||'')}"></label>
+  <label class="lbl">لینک عمومی ربات بله (اختیاری)<input id="baleBotLink" dir="ltr" placeholder="https://ble.ir/نام_ربات یا @username" value="${esc(c.botLink||'')}"></label>
+  <hr><h4>🟣 ربات روبیکا</h4>
+  <label class="lbl">توکن ربات روبیکا<input id="rubikaToken" type="password" autocomplete="new-password" placeholder="${c.rubikaTokenSet?'توکن ثبت شده؛ برای تغییر، توکن جدید وارد کنید':'توکن ربات روبیکا'}"></label>
+  <label class="lbl">شناسه کانال روبیکا (اختیاری)<input id="rubikaChannel" dir="ltr" placeholder="شناسه کانال روبیکا" value="${esc(c.rubikaChannelId||'')}"></label>
+  <label class="lbl">شناسه گروه روبیکا (اختیاری)<input id="rubikaGroup" dir="ltr" placeholder="شناسه گروه روبیکا" value="${esc(c.rubikaGroupId||'')}"></label>
+  <label class="lbl">لینک عمومی ربات روبیکا (اختیاری)<input id="rubikaBotLink" dir="ltr" placeholder="https://rubika.ir/نام_ربات یا @username" value="${esc(c.rubikaBotLink||'')}"></label>
+  <p class="sub">شناسه کانال و گروه برای هر دو ربات اختیاری است؛ کافی است حداقل یکی از آن‌ها را وارد کنید. اگر هیچ مقصدی برای یک ربات وارد نشود، آن ربات در انتشار قیمت‌ها و سفارش‌ها استفاده نمی‌شود و بخش لینک‌هایش هم در پیام نمی‌آید.</p>
+  <label class="lbl">فاصله ارسال خودکار قیمت‌ها (ساعت)<input id="baleInterval" type="number" min="1" max="24" value="${c.intervalHours||6}"></label>
+  <label class="lbl"><span><input id="baleAuto" type="checkbox" ${c.autoPrices?'checked':''}> فعال‌سازی ارسال خودکار قیمت‌ها</span></label>
+  <label class="lbl"><span><input id="baleOrders" type="checkbox" ${c.publishOrders!==false?'checked':''}> انتشار سفارش‌ها و ویرایش پیام پس از تأیید یا رد</span></label>
+  <label class="lbl"><span><input id="baleReviews" type="checkbox" ${c.publishReviews!==false?'checked':''}> انتشار امتیاز و نظر مشتری</span></label>
+  <div class="row" style="display:block;margin:12px 0"><b>وضعیت توکن بله:</b> ${c.tokenSet?'✅ ثبت شده':'❌ ثبت نشده'}<br><b>وضعیت توکن روبیکا:</b> ${c.rubikaTokenSet?'✅ ثبت شده':'❌ ثبت نشده'}<br><b>وب‌هوک بله:</b> ${c.webhookReady?'✅ فعال':'⚠️ تأیید نشده'}<br><small>برای ارسال زمان‌بندی‌شده، نشانی زمان‌بندی زیر باید توسط سرویس زمان‌بندی بیرونی، هر ۱۵ دقیقه یک‌بار فراخوانی شود. خود سایت به‌تنهایی در حالت خواب Vercel اجرای دائمی ندارد.</small><textarea id="baleCronUrl" rows="2" readonly dir="ltr" style="width:100%;margin-top:8px">${esc(c.cronUrl||'')}</textarea><button class="b" id="copyBaleCron" type="button">کپی نشانی زمان‌بندی</button></div>
+  <button class="b p" id="saveBale">💾 ذخیره و اتصال ربات‌ها</button> <button class="b" id="testBale">📨 تست بله</button> <button class="b" id="testRubika">📨 تست روبیکا</button> <button class="b" id="sendBalePrices">📢 ارسال دستی قیمت‌ها</button><p id="baleMsg" aria-live="polite"></p>`;
+  $('copyBaleCron').onclick=async()=>{try{await navigator.clipboard.writeText($('baleCronUrl').value);$('baleMsg').textContent='✅ نشانی کپی شد.'}catch(e){$('baleCronUrl').select();$('baleMsg').textContent='نشانی را انتخاب و کپی کنید.'}};
+  $('saveBale').onclick=async()=>{const m=$('baleMsg');m.textContent='در حال ذخیره...';try{const x=await A().api('admin/bale','POST',{token:$('baleToken').value,channelId:$('baleChannel').value,groupId:$('baleGroup').value,botLink:$('baleBotLink').value,rubikaToken:$('rubikaToken').value,rubikaChannelId:$('rubikaChannel').value,rubikaGroupId:$('rubikaGroup').value,rubikaBotLink:$('rubikaBotLink').value,intervalHours:$('baleInterval').value,autoPrices:$('baleAuto').checked,publishOrders:$('baleOrders').checked,publishReviews:$('baleReviews').checked});m.textContent='✅ '+x.message;await loadBaleSettings()}catch(e){m.textContent='⚠️ '+e.message}};
+  $('testBale').onclick=async()=>{const m=$('baleMsg');try{const x=await A().api('admin/bale/test','POST',{});m.textContent='✅ پیام آزمایشی به '+x.sent+' مقصد ارسال شد.'}catch(e){m.textContent='⚠️ '+e.message}};
+  $('testRubika').onclick=async()=>{const m=$('baleMsg');try{const x=await A().api('admin/rubika/test','POST',{});m.textContent='✅ پیام آزمایشی روبیکا ارسال شد.'}catch(e){m.textContent='⚠️ '+e.message}};
+  $('sendBalePrices').onclick=async()=>{const m=$('baleMsg');try{const x=await A().api('admin/bale/prices','POST',{});m.textContent='✅ گزارش قیمت‌ها به '+x.sent+' مقصد ارسال شد.'}catch(e){m.textContent='⚠️ '+e.message}};
+ }catch(e){box.textContent='⚠️ '+e.message}
+}
+async function loadMaintenanceSettings(){try{const r=await A().api('admin/maintenance');const c=r.config||{};$('maintenanceEnabled').checked=!!c.enabled;$('maintenancePhones').value=(c.allowedPhones||[]).join('\n');$('maintenanceMessage').value=c.message||'سایت در حال تعمیر یا بروزرسانی است. لطفاً بعداً مراجعه کنید.';$('saveMaintenance').onclick=async()=>{const m=$('maintenanceAdminMsg');m.textContent='در حال ذخیره...';try{const x=await A().api('admin/maintenance','POST',{enabled:$('maintenanceEnabled').checked,allowedPhones:$('maintenancePhones').value,message:$('maintenanceMessage').value});m.textContent='✅ تنظیمات ذخیره شد.';if(x.config.enabled){m.textContent+=' حالت تعمیر فعال است؛ مدیر و شماره‌های مجاز دسترسی دارند.'}}catch(e){m.textContent='⚠️ '+e.message}}}catch(e){$('maintenanceAdminMsg').textContent='⚠️ '+e.message}}
+function showMaintenance(message){const box=$('maintenanceScreen');if(!box)return;$('maintenanceMessage').textContent=message||'سایت در حال تعمیر یا بروزرسانی است. لطفاً بعداً مراجعه کنید.';box.style.display='flex';const reg=$('mr');if(reg)reg.style.display='none'}
+function hideMaintenance(){const box=$('maintenanceScreen');if(box)box.style.display='none';const reg=$('mr');if(reg)reg.style.display=''}
+// این توابع از اسکریپت اصلی سایت هم فراخوانی می‌شوند.
+window.showMaintenance=showMaintenance;
+window.hideMaintenance=hideMaintenance;
+async function loadAdminOrders(){try{const r=await A().api('orders');const rows=r.orders||[];$('adminOrderList').innerHTML=rows.length?rows.map(o=>`<div class="row" style="display:block"><div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap"><b>${o.b?'🟢 خرید':'🔴 فروش'} ${esc(o.c)} — #${f(o.no||o.id)}</b><b>${f(o.t)} تومان</b></div><small>${esc(o.u||'')} · تعداد: ${f(o.q)}${!o.b?` · خالص: ${f(o.netQ||o.q)} · کارمزد: ${f(o.feePct||0)}٪`:''}</small><small>وضعیت: ${o.s==='pending'?'در انتظار بررسی':o.s==='done'?'تکمیل شده':'رد شده'}${o.n?' · اطلاعات: '+esc(o.n):''}</small>${o.receipts?.length?`<small>رسیدها: ${receiptLinks(o.receipts)}</small>`:''}<div style="display:flex;gap:6px;flex-wrap:wrap;margin-top:7px">${o.s==='pending'?`<button class="b p" data-order-status="done" data-order-id="${o.id}">تأیید</button><button class="b" data-order-status="rejected" data-order-id="${o.id}">رد</button>`:''}<button class="b" data-order-delete="${o.id}" style="background:#7b2630">حذف سفارش</button></div></div>`).join(''):'سفارشی ثبت نشده است.';$('adminOrderList').querySelectorAll('[data-order-status]').forEach(b=>b.onclick=async()=>{try{await A().api('admin/orders/'+b.dataset.orderId,'PATCH',{status:b.dataset.orderStatus});await A().load();await loadAdminOrders()}catch(e){alert(e.message)}});$('adminOrderList').querySelectorAll('[data-order-delete]').forEach(b=>b.onclick=async()=>{if(!confirm('این سفارش حذف شود؟'))return;try{await A().api('admin/orders/'+b.dataset.orderDelete,'DELETE');await A().load();await loadAdminOrders()}catch(e){alert(e.message)}})}catch(e){$('adminOrderList').textContent=e.message}}
+
+async function loadCustomers(){try{const r=await A().api('admin/customers');window.__customers=r.customers;renderCustomers(r.customers)}catch(e){$('customerList').textContent=e.message}}
+function renderCustomers(rows){const q=($('custSearch')?.value||'').trim().toLowerCase();const a=rows.filter(x=>(x.name+' '+x.phone).toLowerCase().includes(q));$('customerList').innerHTML=a.length?a.map(c=>`<div class="admin-customer"><b>${esc(c.name)}</b><span dir="ltr">${esc(c.phone)}</span><small>کارت: <span dir="ltr">${esc(c.card||'ثبت نشده')}</span></small><small>کیف پول: <strong>${f(c.wallet)} تومان</strong></small><small>کوپن: ${f(c.coupons)}</small><div style="grid-column:1/-1;display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:7px;padding:10px;border:1px solid var(--line);border-radius:12px;background:rgba(30,120,220,.06)"><input data-wallet-balance="${c.id}" type="number" min="0" step="1" value="${Number(c.wallet)||0}" placeholder="موجودی جدید به تومان"><input data-wallet-reason="${c.id}" placeholder="دلیل تغییر موجودی"><button class="b p" data-savewallet="${c.id}">💾 ذخیره موجودی کیف پول</button></div><div style="grid-column:1/-1;display:flex;gap:6px;flex-wrap:wrap"><input data-newpass="${c.id}" type="password" minlength="6" placeholder="رمز جدید برای تنظیم/بازیابی"><button class="b" data-resetpass="${c.id}">ثبت رمز جدید</button><button class="b" data-deletecustomer="${c.id}" style="background:#7b2630">حذف حساب</button></div></div>`).join(''):'مشتری پیدا نشد.';$('customerList').querySelectorAll('[data-savewallet]').forEach(b=>b.onclick=async()=>{const id=b.dataset.savewallet;const balance=$('customerList').querySelector(`[data-wallet-balance=\"${id}\"]`).value;const reason=$('customerList').querySelector(`[data-wallet-reason=\"${id}\"]`).value; if(!reason.trim()){alert('دلیل تغییر موجودی را وارد کن.');return;} if(!confirm('موجودی کیف پول این مشتری روی '+Number(balance).toLocaleString('fa-IR')+' تومان تنظیم شود؟'))return;try{const result=await A().api('admin/customers/'+id+'/wallet','PATCH',{balance,reason});const row=window.__customers.find(x=>x.id===id);if(row)row.wallet=result.wallet;renderCustomers(window.__customers);alert('موجودی کیف پول با موفقیت تغییر کرد.');}catch(e){alert(e.message)}});
+  $('customerList').querySelectorAll('[data-resetpass]').forEach(b=>b.onclick=async()=>{const inp=$('customerList').querySelector(`[data-newpass="${b.dataset.resetpass}"]`);try{await A().api('admin/customers/'+b.dataset.resetpass,'PATCH',{password:inp.value});inp.value='';alert('رمز جدید ثبت شد. رمز قبلی قابل مشاهده نیست.')}catch(e){alert(e.message)}});$('customerList').querySelectorAll('[data-deletecustomer]').forEach(b=>b.onclick=async()=>{if(!confirm('حساب مشتری و سفارش‌ها و درخواست‌های مرتبط حذف شود؟ سفارش‌های خریدِ در انتظار از موجودی رزروشده آزاد می‌شوند. این کار برگشت‌پذیر نیست.'))return;try{await A().api('admin/customers/'+b.dataset.deletecustomer,'DELETE');await loadCustomers();await A().load()}catch(e){alert(e.message)}})}
+async function loadCoinManager(){try{const r=await A().api('coins');coinRows=(r.allCoins||r.coins).map(c=>({...c}));renderCoinManager()}catch(e){$('coinManager').textContent=e.message}}
+function renderCoinManager(){$('coinManager').innerHTML=coinRows.map((c,i)=>`<div class="admin-coin"><input data-c="e" data-i="${i}" value="${esc(c.e||'🪙')}" aria-label="ایموجی"><input data-c="n" data-i="${i}" value="${esc(c.n)}" placeholder="نام سکه"><input data-c="buy" data-i="${i}" type="number" min="0" value="${c.buy}"><input data-c="sell" data-i="${i}" type="number" min="0" value="${c.sell}"><input data-c="stock" data-i="${i}" type="number" min="0" value="${c.stock}"><label><input data-c="active" data-i="${i}" type="checkbox" ${c.active!==false?'checked':''}> فعال</label><input data-c="destination" data-i="${i}" value="${esc(c.destination||'')}" placeholder="شماره موبایل مقصد ۱۱ رقمی (09...)" maxlength="11" inputmode="numeric"><button class="b" data-del="${i}">حذف</button></div>`).join('');$('coinManager').querySelectorAll('[data-c]').forEach(el=>el.onchange=()=>{const i=+el.dataset.i,k=el.dataset.c;coinRows[i][k]=k==='active'?el.checked:(['buy','sell','stock'].includes(k)?+el.value:el.value)});$('coinManager').querySelectorAll('[data-del]').forEach(el=>el.onclick=()=>{coinRows.splice(+el.dataset.del,1);renderCoinManager()})}
+async function saveCoins(){try{await A().api('admin/coins','POST',{coins:coinRows});$('coinMsg').textContent='✅ فهرست سکه‌ها ذخیره شد.';await A().load();loadCoinManager()}catch(e){$('coinMsg').textContent='⚠️ '+e.message}}
+async function loadWalletRequests(){try{const r=await A().api('admin/wallet-requests');$('walletRequests').innerHTML=r.requests.length?r.requests.map(x=>`<div class="row" style="display:block"><b>${x.kind==='topup'?'افزایش موجودی':'برداشت'} — شماره درخواست #${x.no||x.id} — ${esc(x.name)} (${esc(x.phone)})</b><small>${f(x.amount)} تومان · ${x.kind==='withdraw'?'کارت مقصد: '+esc(x.card):'رسیدها: '+receiptLinks(x.receipts)}</small><small>وضعیت: ${x.status==='pending'?'در انتظار بررسی':x.status==='done'?'تأیید شده':'رد شده'}</small>${x.status==='pending'?`<button class="b p" data-wr="${x.id}" data-status="done">تأیید</button> <button class="b" data-wr="${x.id}" data-status="rejected">رد</button>`:''}</div>`).join(''):'درخواستی وجود ندارد.';$('walletRequests').querySelectorAll('[data-wr]').forEach(b=>b.onclick=async()=>{try{await A().api('admin/wallet-requests/'+b.dataset.wr,'PATCH',{status:b.dataset.status});await loadWalletRequests()}catch(e){alert(e.message)}})}catch(e){$('walletRequests').textContent=e.message}}
+// مدیریت ساده‌تر گردونه با فرم قابل فهم
+function simplifyWheel(){const ta=$('lyW');if(!ta||$('wheelBuilder'))return;const wrap=document.createElement('div');wrap.id='wheelBuilder';wrap.innerHTML='<h4>🎡 جایزه‌های گردونه</h4><div id="wheelRows"></div><button type="button" class="b" id="wheelAdd">＋ افزودن جایزه</button><small>نوع جایزه را انتخاب کنید؛ شانس بیشتر یعنی احتمال بیشتر.</small>';ta.parentNode.insertBefore(wrap,ta);ta.style.display='none';const render=()=>{let lines=ta.value.split('\n').filter(Boolean).map(z=>z.split('|'));$('wheelRows').innerHTML=lines.map((v,i)=>`<div class="admin-grid" style="margin:6px 0"><input data-w="l" data-i="${i}" placeholder="نام جایزه" value="${esc(v[0]||'')}"><select data-w="t" data-i="${i}"><option value="none" ${v[1]==='none'?'selected':''}>پوچ</option><option value="coupons" ${v[1]==='coupons'?'selected':''}>کوپن</option><option value="discount" ${v[1]==='discount'?'selected':''}>تخفیف درصدی</option></select><input data-w="v" data-i="${i}" type="number" placeholder="مقدار" value="${esc(v[2]||0)}"><input data-w="w" data-i="${i}" type="number" placeholder="شانس" value="${esc(v[3]||1)}"><button class="b" data-wdel="${i}">حذف</button></div>`).join('');$('wheelRows').querySelectorAll('[data-w]').forEach(el=>el.onchange=()=>{const arr=ta.value.split('\n').filter(Boolean).map(z=>z.split('|'));arr[+el.dataset.i][['l','t','v','w'].indexOf(el.dataset.w)]=el.value;ta.value=arr.map(a=>a.join('|')).join('\n')});$('wheelRows').querySelectorAll('[data-wdel]').forEach(el=>el.onclick=()=>{const arr=ta.value.split('\n').filter(Boolean);arr.splice(+el.dataset.wdel,1);ta.value=arr.join('\n');render()})};$('wheelAdd').onclick=()=>{ta.value+=(ta.value?'\n':'')+'جایزه جدید|coupons|1|1';render()};render()}
+function couponUI(){const d=$('lyA');if(!d||$('lyCountFinal'))return;const ph=$('lyPh'),delta=$('lyDl');if(!ph||!delta)return;delta.placeholder='تعداد نهایی کوپن';delta.type='number';delta.min='0';delta.removeAttribute('inputmode');delta.id='lyCountFinal';const b=$('lyA2');b.textContent='نمایش موجودی';b.onclick=async()=>{const m=$('lyM2');try{const r=await A().api('admin/coupons','POST',{phone:ph.value,lookup:true});m.textContent=`${r.name} — موجودی فعلی: ${f(r.coupons)} کوپن`;}catch(e){m.textContent='⚠️ '+e.message}};const apply=document.createElement('button');apply.className='b p';apply.textContent='ثبت تعداد نهایی';apply.onclick=async()=>{const m=$('lyM2');try{const r=await A().api('admin/coupons','POST',{phone:ph.value,count:delta.value});m.textContent=`✅ موجودی نهایی ${r.name}: ${f(r.coupons)} کوپن`}catch(e){m.textContent='⚠️ '+e.message}};b.insertAdjacentElement('afterend',apply);}
+function accountLoad(){const box=$('accountBox');if(!box)return;if(!A()?.me){box.innerHTML='<p class="sub">برای مشاهده اطلاعات حساب وارد شوید.</p>';return}const u=A().me;const date=u.date?new Date(u.date).toLocaleDateString('fa-IR'):'—';box.innerHTML=`<div class="box" style="margin-bottom:14px"><h4>اطلاعات حساب</h4><div class="row"><span>👤 نام و نام خانوادگی</span><b>${esc(u.name||'—')}</b></div><div class="row"><span>📱 شماره موبایل</span><b dir="ltr">${esc(u.phone||'—')}</b></div><div class="row"><span>💳 شماره کارت</span><b dir="ltr">${esc(u.card||'ثبت نشده')}</b></div><div class="row"><span>📅 تاریخ عضویت</span><b>${date}</b></div></div><div class="box account-form" style="margin-bottom:14px"><h4>✏️ ویرایش نام</h4><label class="lbl">نام<input id="profileFirstName" value="${esc((u.name||'').trim().split(/\s+/)[0]||'')}" placeholder="نام"></label><label class="lbl">نام خانوادگی<input id="profileLastName" value="${esc((u.name||'').trim().split(/\s+/).slice(1).join(' '))}" placeholder="نام خانوادگی"></label><button class="b p account-save" id="profileNameSave">💾 ذخیره</button><h4>💳 ویرایش شماره کارت</h4><label class="lbl">شماره کارت<input id="profileCard" dir="ltr" inputmode="numeric" maxlength="19" value="${esc(u.card||'')}" placeholder="شماره کارت ۱۶ رقمی"></label><label class="lbl">رمز عبور فعلی برای تأیید تغییرات<input id="profileCurrent" type="password" autocomplete="current-password" placeholder="رمز عبور فعلی"></label><button class="b p account-save" id="profileSave">💾 ذخیره</button><p id="profileMsg"></p></div><div class="box account-form"><h4>🔐 تغییر رمز عبور</h4><label class="lbl">رمز فعلی<input id="passCurrent" type="password" autocomplete="current-password" placeholder="رمز فعلی"></label><label class="lbl">رمز جدید<input id="passNew" type="password" autocomplete="new-password" placeholder="رمز جدید"></label><label class="lbl">تکرار رمز جدید<input id="passConfirm" type="password" autocomplete="new-password" placeholder="تکرار رمز جدید"></label><button class="b p account-save" id="passSave">🔐 تغییر رمز</button><p id="passMsg"></p></div>`;$('profileNameSave').onclick=async()=>{const m=$('profileMsg');try{const r=await A().api('profile','PATCH',{name:[$('profileFirstName').value.trim(),$('profileLastName').value.trim()].filter(Boolean).join(' '),card:A().me.card||'',currentPassword:$('profileCurrent').value});ME_ACCOUNT_UPDATE(r.user);m.textContent='✅ نام ذخیره شد.';accountLoad()}catch(e){m.textContent='⚠️ '+e.message}};$('profileSave').onclick=async()=>{const m=$('profileMsg');try{const r=await A().api('profile','PATCH',{name:[$('profileFirstName').value.trim(),$('profileLastName').value.trim()].filter(Boolean).join(' '),card:$('profileCard').value,currentPassword:$('profileCurrent').value});ME_ACCOUNT_UPDATE(r.user);m.textContent='✅ اطلاعات حساب ذخیره شد.';accountLoad()}catch(e){m.textContent='⚠️ '+e.message}};$('passSave').onclick=async()=>{const m=$('passMsg');try{await A().api('profile/password','PATCH',{currentPassword:$('passCurrent').value,newPassword:$('passNew').value,confirmPassword:$('passConfirm').value});m.textContent='✅ رمز عبور تغییر کرد.';$('passCurrent').value=$('passNew').value=$('passConfirm').value=''}catch(e){m.textContent='⚠️ '+e.message}}}function ME_ACCOUNT_UPDATE(user){A().updateMe(user);}
+function settingsWallet(){const input=$('sWalletCard');if(input&&A()?.settings)input.value=A().settings.walletCard||'';window.sS=async()=>{try{const st=A().settings||{};await A().api('admin/settings','POST',{website:$('sWebsite').value,bale:$('sBale').value,rubika:$('sRub').value,support:$('sSup').value,card:$('sCard').value,walletCard:$('sWalletCard').value,cardOwner:$('sCO').value,rules:$('sRules').value,minOrder:st.minOrder||200,sellFeePct:st.sellFeePct||0,minWithdraw:st.minWithdraw||1000,sellCardAllowlist:st.sellCardAllowlist||[]});await A().load();$('sm').textContent='✅ تنظیمات ذخیره شد.'}catch(e){$('sm').textContent='⚠️ '+e.message}}}
+document.addEventListener('app:loaded',()=>{walletLoad();accountLoad();const topBtn=$('adminTopBtn');if(topBtn)topBtn.style.display=A()?.me?.admin?'':'none';if(A()?.me?.admin){addAdminSections();simplifyWheel();couponUI();settingsWallet()}else if(adm)adm.style.display='none'});
+})();
+</script>
+
+</body>
+</html>
