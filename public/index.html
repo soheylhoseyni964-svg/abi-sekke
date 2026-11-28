@@ -549,6 +549,34 @@ body.db-booting>header,body.db-booting>main,body.db-booting>nav,body.db-booting>
 @keyframes splashProgress{0%{transform:translateX(165%)}100%{transform:translateX(-265%)}}
 
 </style>
+
+<style id="abi-sekke-stats-background">
+/* پس‌زمینه اختصاصی بخش آمار؛ تصویر در موبایل و دسکتاپ کامل و متناسب می‌ماند */
+.hero .stats{
+  position:relative; isolation:isolate; overflow:hidden; box-sizing:border-box;
+  min-height:250px; padding:22px 14px 18px; border:1px solid #087dff;
+  border-radius:22px; background-color:#02040b;
+  background-image:url('/stats-bg.jpg'); background-repeat:no-repeat;
+  background-position:center center; background-size:contain;
+  display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); align-items:end;
+  gap:10px; box-shadow:0 0 24px #087dff24;
+}
+.hero .stats>div{
+  min-width:0; padding:12px 8px; text-align:center; box-sizing:border-box;
+  border:1px solid #168bff88; border-radius:13px;
+  background:rgba(1,7,20,.78); backdrop-filter:blur(3px);
+  color:#e8f4ff;
+}
+.hero .stats b{color:#43caff; text-shadow:0 0 12px #087dff99; overflow-wrap:anywhere}
+@media(max-width:620px){
+  .hero .stats{width:100%; min-height:330px; padding:14px 10px;
+    grid-template-columns:repeat(2,minmax(0,1fr)); gap:9px;
+    background-size:contain; background-position:center center; border-radius:18px}
+  .hero .stats>div{padding:10px 6px; font-size:.75rem; min-height:66px;
+    display:flex; flex-direction:column; justify-content:center; gap:3px}
+  .hero .stats b{font-size:1.15rem; line-height:1.4}
+}
+</style>
 </head>
 <body class="db-booting">
 <div id="dbSplash" role="status" aria-live="polite">
