@@ -508,7 +508,24 @@ nav{background:rgba(4,12,25,.91)!important;backdrop-filter:blur(16px)!important;
 .mobile-links{background:rgba(4,12,25,.88)!important}
 input,select,textarea,.calc select,.calc input,.calc textarea{background:rgba(5,17,32,.88)!important}
 @media(max-width:700px){
- body{background-position:center 32%!important;background-attachment:scroll!important}
+ /* موبایل: تصویر در یک لایه ثابت با اندازه صفحه نمایش داده شود، نه به اندازه کل صفحه */
+ body{
+  background-color:#050b18!important;
+  background-image:none!important;
+  background-attachment:scroll!important;
+ }
+ body:after{
+  content:"";
+  position:fixed;
+  inset:0;
+  z-index:-2;
+  pointer-events:none;
+  background-image:linear-gradient(180deg,rgba(3,8,18,.48),rgba(3,9,20,.70)),url('/wolf-moon-bg.jpg');
+  background-position:center 38%;
+  background-size:cover;
+  background-repeat:no-repeat;
+  transform:translateZ(0);
+ }
  .card,details,.end,.hero,#adm,.admin-pane,.mb,#accountBox>.box,.loy .box{backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
 }
 @media(prefers-reduced-motion:reduce){body:before{animation:none}}
