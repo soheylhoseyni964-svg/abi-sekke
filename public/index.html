@@ -530,9 +530,42 @@ input,select,textarea,.calc select,.calc input,.calc textarea{background:rgba(5,
 }
 @media(prefers-reduced-motion:reduce){body:before{animation:none}}
 
+
+/* صفحه انتظار تا آماده شدن ارتباط با پایگاه داده */
+body.db-booting{overflow:hidden}
+body.db-booting>header,body.db-booting>main,body.db-booting>nav,body.db-booting>footer,body.db-booting>section,body.db-booting>div:not(#dbSplash),body.db-booting>script{visibility:hidden}
+#dbSplash{position:fixed;inset:0;z-index:999999;background:#090a1b;display:flex;align-items:center;justify-content:center;text-align:center;padding:24px;direction:rtl;color:#f5f0d7}
+#dbSplash .splash-inner{width:min(100%,360px);display:flex;flex-direction:column;align-items:center;gap:18px}
+#dbSplash .splash-mark{width:142px;height:142px;display:grid;place-items:center;position:relative;margin-bottom:4px}
+#dbSplash .splash-mark:before{content:"";position:absolute;inset:0;border:2px solid #393342;border-top-color:#e4bd4c;border-radius:50%;animation:splashSpin 3s linear infinite}
+#dbSplash .splash-coin{width:96px;height:96px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 35% 28%,#fff0a0,#d7a928 68%,#986d12);border:4px double #f4d66c;box-shadow:0 0 24px #d8ae3440,inset 0 0 12px #fff6}
+#dbSplash .splash-coin svg{width:62px;height:62px}
+#dbSplash .splash-title{font-size:clamp(22px,6vw,29px);font-weight:800;color:#f0d05c;line-height:1.7}
+#dbSplash .splash-sub{font-size:15px;color:#a8a6b4}
+#dbSplash .splash-track{width: min(290px,90%);height:5px;border-radius:9px;background:#282536;overflow:hidden;margin-top:8px;direction:rtl}
+#dbSplash .splash-fill{height:100%;width:38%;border-radius:9px;background:linear-gradient(90deg,#9b7928,#f2d35d);animation:splashProgress 1.8s ease-in-out infinite}
+#dbSplash .splash-error{font-size:12px;color:#d9a8a8;min-height:22px}
+@keyframes splashSpin{to{transform:rotate(360deg)}}
+@keyframes splashProgress{0%{transform:translateX(165%)}100%{transform:translateX(-265%)}}
+
 </style>
 </head>
-<body>
+<body class="db-booting">
+<div id="dbSplash" role="status" aria-live="polite">
+  <div class="splash-inner">
+    <div class="splash-mark"><div class="splash-coin">
+      <svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 4 59 41 96 50 59 59 50 96 41 59 4 50 41 41Z" fill="#6f5414"/><path d="M50 20 55 45 80 50 55 55 50 80 45 55 20 50 45 45Z" fill="#fff0a0"/><circle cx="50" cy="50" r="6" fill="#fff8d0" stroke="#7b601c" stroke-width="2"/></svg>
+    </div></div>
+    <div class="splash-title">بازار سکه ⚡ ابی سکه</div>
+    <div class="splash-sub" id="dbSplashMessage">لطفاً چند لحظه صبر کنید</div>
+    <div class="splash-track"><div class="splash-fill"></div></div>
+    <div class="splash-error" id="dbSplashError"></div>
+  </div>
+</div>
+<script>
+window.hideDbSplash=function(){document.body.classList.remove('db-booting');var x=document.getElementById('dbSplash');if(x)x.remove()};
+window.dbSplashError=function(message){var x=document.getElementById('dbSplashError');if(x)x.textContent=message||'اتصال برقرار نشد؛ در حال تلاش مجدد...'};
+</script>
 <header><div class="w"><div class="logo"><i>$</i>ابی سکه</div><div class="desktop-links"><a href="#prices">قیمت‌ها</a><a href="#features">امکانات</a><a href="#faq">سؤالات متداول</a><a href="#rules">قوانین</a><a href="#loy">کوپن‌ها</a><a href="#lb">رتبه‌بندی</a></div><div class="header-actions"><a class="b" href="#" onclick="openM('login');return false">ورود</a><a class="b p" href="#" onclick="openM('reg');return false">ثبت‌نام</a></div></div></header>
 <main class="w">
 <section class="hero">
@@ -708,7 +741,7 @@ if(first||$("adm").style.display==="none"){$("sWebsite").value=s.website||"";$("
 $("cardNote").textContent=s.card?"✅ شماره کارت ذخیره‌شده روی سرور: "+s.card:"⚠️ هنوز شماره کارتی روی سرور ذخیره نشده است.";
 const ls=(s.rules||"").split("\n").map(x=>x.trim()).filter(Boolean);$("ruL").innerHTML=ls.map(l=>`<li>${esc(l)}</li>`).join("");$("rules").style.display=$("ruL").closest(".card").style.display=ls.length?"":"none"}
 window.sS=async()=>{try{const r=await api("admin/settings","POST",{website:$("sWebsite").value,bale:$("sBale").value,rubika:$("sRub").value,support:$("sSup").value,card:$("sCard").value,cardOwner:$("sCO").value,rules:$("sRules").value});if(!("card" in r.settings)||!("rules" in r.settings))throw new Error("سرور قدیمی است. پنجره سیاه را با Ctrl+C ببندید و start.bat را دوباره اجرا کنید.");await load();$("sm").textContent="✅ لینک‌ها ذخیره شد."}catch(x){$("sm").textContent="⚠️ "+x.message}};
-async function load(){try{const c=await api("coins");window.hideMaintenance();CARD=c.card;CARDO=c.cardOwner;window.__app.settings=c.settings||{};$("verNote").textContent="نسخه سرور: "+(c.v||"قدیمی (سرور را دوباره روشن کنید)");applySet(c.settings||{});applyCoins(c.coins||[]);if(ME){try{const r=await api("orders");O.length=0;O.push(...(r.orders||[]))}catch(orderError){O.length=0;nt.textContent="⚠️ دریافت سفارش‌ها ناموفق بود: "+orderError.message}}else O.length=0;rO();loadStats();document.dispatchEvent(new Event("app:loaded"))}catch(e){if(e.maintenance)window.showMaintenance(e.message);throw e}}
+async function load(){try{const c=await api("coins");window.hideMaintenance();CARD=c.card;CARDO=c.cardOwner;window.__app.settings=c.settings||{};$("verNote").textContent="نسخه سرور: "+(c.v||"قدیمی (سرور را دوباره روشن کنید)");applySet(c.settings||{});applyCoins(c.coins||[]);if(ME){try{const r=await api("orders");O.length=0;O.push(...(r.orders||[]))}catch(orderError){O.length=0;nt.textContent="⚠️ دریافت سفارش‌ها ناموفق بود: "+orderError.message}}else O.length=0;rO();loadStats();document.dispatchEvent(new Event("app:loaded"));if(window.hideDbSplash)window.hideDbSplash()}catch(e){if(window.dbSplashError)window.dbSplashError("اتصال به سرور برقرار نشد؛ در حال تلاش مجدد...");if(e.maintenance)window.showMaintenance(e.message);throw e}}
 function ui(){const h=document.querySelectorAll("header .header-actions>.b");
 if(ME){h[0].textContent="👤 "+ME.name;h[0].onclick=e=>{e.preventDefault();location.hash="ord"};h[1].textContent="خروج";h[1].onclick=async e=>{e.preventDefault();await api("logout","POST");ME=null;ui();load()};
 let wb=$("headerWallet");if(!wb){wb=document.createElement("a");wb.id="headerWallet";wb.href="#walletTitle";wb.innerHTML='👛 کیف پول <span>—</span>';h[0].insertAdjacentElement("afterend",wb)}wb.style.display="inline-block";
@@ -972,7 +1005,7 @@ async function loadBaleSettings(){
  }catch(e){box.textContent='⚠️ '+e.message}
 }
 async function loadMaintenanceSettings(){try{const r=await A().api('admin/maintenance');const c=r.config||{};$('maintenanceEnabled').checked=!!c.enabled;$('maintenancePhones').value=(c.allowedPhones||[]).join('\n');$('maintenanceMessage').value=c.message||'سایت در حال تعمیر یا بروزرسانی است. لطفاً بعداً مراجعه کنید.';$('saveMaintenance').onclick=async()=>{const m=$('maintenanceAdminMsg');m.textContent='در حال ذخیره...';try{const x=await A().api('admin/maintenance','POST',{enabled:$('maintenanceEnabled').checked,allowedPhones:$('maintenancePhones').value,message:$('maintenanceMessage').value});m.textContent='✅ تنظیمات ذخیره شد.';if(x.config.enabled){m.textContent+=' حالت تعمیر فعال است؛ مدیر و شماره‌های مجاز دسترسی دارند.'}}catch(e){m.textContent='⚠️ '+e.message}}}catch(e){$('maintenanceAdminMsg').textContent='⚠️ '+e.message}}
-function showMaintenance(message){const box=$('maintenanceScreen');if(!box)return;$('maintenanceMessage').textContent=message||'سایت در حال تعمیر یا بروزرسانی است. لطفاً بعداً مراجعه کنید.';box.style.display='flex';const reg=$('mr');if(reg)reg.style.display='none'}
+function showMaintenance(message){if(window.hideDbSplash)window.hideDbSplash();const box=$('maintenanceScreen');if(!box)return;$('maintenanceMessage').textContent=message||'سایت در حال تعمیر یا بروزرسانی است. لطفاً بعداً مراجعه کنید.';box.style.display='flex';const reg=$('mr');if(reg)reg.style.display='none'}
 function hideMaintenance(){const box=$('maintenanceScreen');if(box)box.style.display='none';const reg=$('mr');if(reg)reg.style.display=''}
 // این توابع از اسکریپت اصلی سایت هم فراخوانی می‌شوند.
 window.showMaintenance=showMaintenance;
