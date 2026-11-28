@@ -481,6 +481,38 @@ nav a:hover,.desktop-links a:hover{color:#62dcff}
 
 /* حذف نوار لینک‌های زیر هدر فقط در موبایل؛ منوی پایین موبایل دست‌نخورده می‌ماند */
 @media(max-width:620px){header nav.mobile-links,.mobile-links{display:none!important}}
+
+
+/* ===== Wolf & Moon background: all pages ===== */
+body{
+ background-color:#050b18!important;
+ background-image:linear-gradient(180deg,rgba(3,8,18,.48),rgba(3,9,20,.70)),url('/wolf-moon-bg.jpg')!important;
+ background-position:center 38%!important;
+ background-size:cover!important;
+ background-repeat:no-repeat!important;
+ background-attachment:fixed!important;
+}
+body:before{
+ background:radial-gradient(ellipse at 50% 35%,rgba(28,139,255,.12),transparent 58%),linear-gradient(180deg,rgba(2,8,18,.08),rgba(2,8,18,.18));
+ opacity:1;
+}
+header{background:rgba(4,12,25,.82)!important;border-bottom:1px solid rgba(75,174,255,.25)!important;backdrop-filter:blur(16px)!important;-webkit-backdrop-filter:blur(16px)!important}
+.card,details,.end,.hero,#adm,.admin-pane,.mb,#accountBox>.box,.loy .box{
+ background:linear-gradient(145deg,rgba(12,31,54,.78),rgba(5,16,32,.82))!important;
+ border-color:rgba(82,163,230,.30)!important;
+ box-shadow:0 14px 42px rgba(0,0,0,.32),inset 0 1px rgba(255,255,255,.045)!important;
+ backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);
+}
+.stats>div,.res,.admin-pane,.admin-nav .b{background:rgba(7,22,40,.76)!important}
+nav{background:rgba(4,12,25,.91)!important;backdrop-filter:blur(16px)!important;-webkit-backdrop-filter:blur(16px)!important}
+.mobile-links{background:rgba(4,12,25,.88)!important}
+input,select,textarea,.calc select,.calc input,.calc textarea{background:rgba(5,17,32,.88)!important}
+@media(max-width:700px){
+ body{background-position:center 32%!important;background-attachment:scroll!important}
+ .card,details,.end,.hero,#adm,.admin-pane,.mb,#accountBox>.box,.loy .box{backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+}
+@media(prefers-reduced-motion:reduce){body:before{animation:none}}
+
 </style>
 </head>
 <body>
