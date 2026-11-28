@@ -582,40 +582,52 @@ body.db-booting>header,body.db-booting>main,body.db-booting>nav,body.db-booting>
 }
 @media(max-width:620px){
   .hero{
-    background-position:center 48%!important;
-    background-size:cover!important;
-    padding:34px 22px 26px!important;
-    border-radius:23px!important;
+    width:100%!important;
+    max-width:100%!important;
+    background-position:center center!important;
+    /* تصویر کامل در عرض پنل موبایل جا می‌گیرد و از طرفین بریده نمی‌شود */
+    background-size:100% 100%!important;
+    background-repeat:no-repeat!important;
+    padding:26px 16px 20px!important;
+    margin-inline:auto!important;
+    border-radius:20px!important;
+    overflow:hidden!important;
   }
+  .hero h1{font-size:clamp(1.55rem,7vw,2rem)!important;line-height:1.45!important}
+  .hero p{max-width:100%!important;font-size:.88rem!important}
+  .hero .pill{max-width:100%;font-size:.78rem;padding:3px 11px}
+  .hero .cta{gap:7px!important}
+  .hero .cta .b{min-width:0;padding:10px 6px!important;font-size:.82rem!important}
+  .hero .stats{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:8px!important;padding-top:16px!important}
   .hero .stats>div{
-    background:rgba(5,18,35,.62)!important;
+    min-width:0!important;min-height:62px;padding:8px 5px!important;
+    background:rgba(5,18,35,.62)!important;font-size:.72rem!important;
   }
+  .hero .stats b{font-size:1.08rem!important;line-height:1.35!important}
 }
 
 </style>
 
 <style id="abi-sekke-stats-background">
-/* پس‌زمینه اختصاصی بخش آمار؛ تصویر در موبایل و دسکتاپ کامل و متناسب می‌ماند */
+/* بخش آمار روی همان پس‌زمینه یکپارچه پنل معرفی قرار می‌گیرد؛ تصویر جداگانه حذف شد */
 .hero .stats{
-  position:relative; isolation:isolate; overflow:hidden; box-sizing:border-box;
-  min-height:250px; padding:22px 14px 18px; border:1px solid #087dff;
-  border-radius:22px; background-color:#02040b;
-  background-image:url('/stats-bg.jpg'); background-repeat:no-repeat;
-  background-position:center center; background-size:contain;
-  display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); align-items:end;
-  gap:10px; box-shadow:0 0 24px #087dff24;
+  position:relative; box-sizing:border-box; width:100%; min-height:0;
+  padding:22px 0 0; border:0; border-radius:0;
+  background:transparent!important; background-image:none!important;
+  display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); align-items:stretch;
+  gap:10px; box-shadow:none!important;
 }
 .hero .stats>div{
   min-width:0; padding:12px 8px; text-align:center; box-sizing:border-box;
-  border:1px solid #168bff88; border-radius:13px;
-  background:rgba(1,7,20,.78); backdrop-filter:blur(3px);
-  color:#e8f4ff;
+  border:1px solid rgba(108,194,255,.34); border-radius:13px;
+  background:rgba(7,24,44,.48)!important; backdrop-filter:blur(12px);
+  -webkit-backdrop-filter:blur(12px); color:#e8f4ff;
 }
 .hero .stats b{color:#43caff; text-shadow:0 0 12px #087dff99; overflow-wrap:anywhere}
 @media(max-width:620px){
-  .hero .stats{width:100%; min-height:330px; padding:14px 10px;
+  .hero .stats{width:100%; min-height:0; padding:20px 0 0;
     grid-template-columns:repeat(2,minmax(0,1fr)); gap:9px;
-    background-size:contain; background-position:center center; border-radius:18px}
+    background:transparent!important; background-image:none!important;}
   .hero .stats>div{padding:10px 6px; font-size:.75rem; min-height:66px;
     display:flex; flex-direction:column; justify-content:center; gap:3px}
   .hero .stats b{font-size:1.15rem; line-height:1.4}
